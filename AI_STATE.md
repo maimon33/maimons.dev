@@ -35,3 +35,4 @@
 - New home section `#off-the-clock` (nav label "Fun") with Cookbook (cookbook.maimons.dev + GitHub), Games and Piano moved from Tools.
 - Icons `celebration`, `restaurant_menu` added to the index icon subset.
 - Open: Tools grid now has 4 cards in a 3-column layout (Settings alone on row 2).
+- 2026-12-03: uptime.html no longer links the S3 quick-create (TLS fails on the dotted bucket host, objects return 403); template links point to GitHub. Screenshot placeholders removed. trufo.html encryption claim now says KMS at rest (app-level content is only base64).
