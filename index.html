@@ -21,7 +21,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=architecture,arrow_outward,bolt,call,cloud_sync,construction,deployed_code,edit_note,extension,lock,mail,mark_email_read,monitoring,open_in_new,piano,rocket_launch,schedule,settings_backup_restore,shield_person,shield_with_heart,sports_esports&amp;display=block" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=architecture,arrow_outward,bolt,call,celebration,cloud_sync,construction,deployed_code,edit_note,extension,lock,mail,mark_email_read,monitoring,open_in_new,piano,restaurant_menu,rocket_launch,schedule,settings_backup_restore,shield_person,shield_with_heart,sports_esports&amp;display=block" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <style>
         @media (prefers-reduced-motion: no-preference) {
@@ -100,6 +100,7 @@
                 <div class="flex items-center gap-5 sm:gap-8 font-label text-[11px] sm:text-xs tracking-[0.16em] uppercase text-outline">
                     <a class="hover:text-primary transition-colors" href="#architecture">Projects</a>
                     <a class="hover:text-primary transition-colors" href="#tools">Tools</a>
+                    <a class="hover:text-primary transition-colors" href="#off-the-clock">Fun</a>
                     <a class="hover:text-primary transition-colors" href="#contact">Contact</a>
                 </div>
             </div>
@@ -512,31 +513,6 @@
                         </a>
                     </div>
                 </div>
-                <!-- Piano -->
-                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
-                    <div>
-                        <div class="mb-6 flex justify-between items-start">
-                            <div class="p-3 bg-surface-container-high rounded-lg text-tertiary">
-                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">piano</span>
-                            </div>
-                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
-                        </div>
-                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-tertiary transition-colors">Piano</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
-                            A focused music workspace for piano practice, exploration, and lightweight interactive playing in the browser.
-                        </p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Music</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Interactive</span>
-                        </div>
-                    </div>
-                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-                        <a href="https://piano.maimons.dev/" target="_blank" rel="noopener noreferrer"
-                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
-                            Open Page
-                        </a>
-                    </div>
-                </div>
                 <!-- Notes -->
                 <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
                     <div>
@@ -559,6 +535,68 @@
                         <a href="https://notes.maimons.dev/" target="_blank" rel="noopener noreferrer"
                             class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
                             Open Page
+                        </a>
+                    </div>
+                </div>
+                <!-- Settings Manager -->
+                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-tertiary/40 transition-colors flex flex-col justify-between min-h-[320px]">
+                    <div>
+                        <div class="mb-6 flex justify-between items-start">
+                            <div class="p-3 bg-surface-container-high rounded-lg text-tertiary"><span aria-hidden="true" class="material-symbols-outlined text-3xl">settings_backup_restore</span></div>
+                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-tertiary transition-colors">open_in_new</span>
+                        </div>
+                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-tertiary transition-colors">Settings</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">Repeatable workstation shell settings with opt-in encrypted backups, scheduling, audit logs, and a localhost-only dashboard.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Bash</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">GPG AES-256</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Local First</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+                        <a href="settings.html" class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">Read More</a>
+                        <a href="https://github.com/maimon33/settings" target="_blank" rel="noopener noreferrer" class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Off the Clock -->
+        <section class="py-20 sm:py-24 md:py-32 px-5 sm:px-8 max-w-7xl mx-auto w-full border-t border-outline-variant/10" id="off-the-clock">
+            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-4 mb-12 sm:mb-16">
+                <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter">Off the clock</h2>
+                <span class="hidden md:flex font-label text-xs tracking-widest text-outline uppercase items-center gap-2">
+                    <span aria-hidden="true" class="material-symbols-outlined text-xs">celebration</span>
+                    Just for fun
+                </span>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cookbook -->
+                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
+                    <div>
+                        <div class="mb-6 flex justify-between items-start">
+                            <div class="p-3 bg-surface-container-high rounded-lg text-tertiary">
+                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">restaurant_menu</span>
+                            </div>
+                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
+                        </div>
+                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-tertiary transition-colors">Cookbook</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                            A Hebrew-first recipe app that installs on your phone: instant search, cook mode with timers, a screen that stays awake, and AI help for importing and translating recipes.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">PWA</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Node</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Claude AI</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+                        <a href="https://cookbook.maimons.dev/" target="_blank" rel="noopener noreferrer"
+                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
+                            Open Page
+                        </a>
+                        <a href="https://github.com/maimon33/cookbook" target="_blank" rel="noopener noreferrer"
+                            class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">
+                            GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
                         </a>
                     </div>
                 </div>
@@ -587,24 +625,29 @@
                         </a>
                     </div>
                 </div>
-                <!-- Settings Manager -->
-                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-tertiary/40 transition-colors flex flex-col justify-between min-h-[320px]">
+                <!-- Piano -->
+                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
                     <div>
                         <div class="mb-6 flex justify-between items-start">
-                            <div class="p-3 bg-surface-container-high rounded-lg text-tertiary"><span aria-hidden="true" class="material-symbols-outlined text-3xl">settings_backup_restore</span></div>
-                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-tertiary transition-colors">open_in_new</span>
+                            <div class="p-3 bg-surface-container-high rounded-lg text-tertiary">
+                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">piano</span>
+                            </div>
+                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
                         </div>
-                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-tertiary transition-colors">Settings</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">Repeatable workstation shell settings with opt-in encrypted backups, scheduling, audit logs, and a localhost-only dashboard.</p>
+                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-tertiary transition-colors">Piano</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                            A focused music workspace for piano practice, exploration, and lightweight interactive playing in the browser.
+                        </p>
                         <div class="flex flex-wrap gap-2">
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Bash</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">GPG AES-256</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Local First</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Music</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Interactive</span>
                         </div>
                     </div>
                     <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-                        <a href="settings.html" class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">Read More</a>
-                        <a href="https://github.com/maimon33/settings" target="_blank" rel="noopener noreferrer" class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span></a>
+                        <a href="https://piano.maimons.dev/" target="_blank" rel="noopener noreferrer"
+                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
+                            Open Page
+                        </a>
                     </div>
                 </div>
             </div>
