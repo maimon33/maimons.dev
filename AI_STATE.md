@@ -5,7 +5,7 @@
 - Static multi-page HTML styled with Tailwind CSS v3 (CLI build), deployed to S3 (`www.maimons.dev`) via GitHub Actions.
 
 ## Key files
-- `index.html` — home page; project/tool cards link to the detail pages.
+- `index.html` — home page. Sections: projects (`#architecture`), Tools (`#tools`), Off the clock (`#off-the-clock`: hobby apps — Cookbook, Games, Piano — whose cards open the live site, no detail page).
 - `*.html` (others) — project detail pages, self-contained.
 - `src/input.css` — Tailwind entry + shared CSS: default color/radius variables, `color-scheme`, cross-document view transitions.
 - `tailwind.config.js` — maps every color token to `rgb(var(--c-<name>) / <alpha-value>)` and radii to `var(--r*)`.
@@ -31,3 +31,7 @@
 - Replaced Tailwind Play CDN with CLI build (`styles.css`), CSS-variable theming; verified pixel-identical render before other changes.
 - Added color-scheme, view transitions, speculation rules, OG tags, icon subsetting + aria-hidden, reduced-motion gating, landmark/heading fixes, aria-current breadcrumbs, 11px minimum label size, local WebP images, PNG favicons, deploy workflow build step and `images/**` trigger.
 - Follow-up: `.DS_Store` and `favicon.jpeg` may still exist in the S3 bucket (excluded files aren't removed by `--delete`).
+### 2026-12-03 — "Off the clock" section, Cookbook card
+- New home section `#off-the-clock` (nav label "Fun") with Cookbook (cookbook.maimons.dev + GitHub), Games and Piano moved from Tools.
+- Icons `celebration`, `restaurant_menu` added to the index icon subset.
+- Open: Tools grid now has 4 cards in a 3-column layout (Settings alone on row 2).
