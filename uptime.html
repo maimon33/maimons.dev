@@ -19,7 +19,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=admin_panel_settings,arrow_back,arrow_outward,cloud_sync,description,dns,hub,lan,monitoring,notifications_active,public,savings,storage,terminal&amp;display=block" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=arrow_back,arrow_outward,cloud_sync,description,dns,hub,lan,monitoring,notifications_active,public,savings,storage,terminal&amp;display=block" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <style>
         .material-symbols-outlined {
@@ -76,9 +76,6 @@
                 <span aria-current="page" class="font-headline font-bold text-xl tracking-tight text-on-surface uppercase">Uptime</span>
             </div>
             <div class="hidden md:flex items-center gap-8">
-                <a class="px-5 py-2 rounded-lg bg-surface-container-high border border-outline-variant/30 text-primary font-semibold text-sm hover:bg-surface-bright transition-all"
-                    href="https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/quickcreate?templateURL=https://www.maimons.dev.s3.amazonaws.com/uptime/cloudformation/uptime-bootstrap.yaml"
-                    target="_blank" rel="noopener noreferrer">DEPLOY TO AWS</a>
                 <a class="font-label text-sm tracking-widest text-on-surface/60 hover:text-primary transition-colors"
                     href="https://github.com/maimon33/uptime#readme" target="_blank" rel="noopener noreferrer">DOCUMENTATION</a>
                 <a class="font-label text-sm tracking-widest text-on-surface/60 hover:text-primary transition-colors"
@@ -113,7 +110,7 @@
                             Read Docs
                         </a>
                         <a class="px-8 py-4 rounded-lg bg-surface-container-highest border border-outline-variant/15 text-primary font-bold tracking-tight hover:bg-surface-bright transition-all"
-                            href="https://www.maimons.dev.s3.amazonaws.com/uptime/cloudformation/uptime-bootstrap.yaml" target="_blank" rel="noopener noreferrer">
+                            href="https://github.com/maimon33/uptime/blob/main/cloudformation/uptime-bootstrap.yaml" target="_blank" rel="noopener noreferrer">
                             View Bootstrap Template
                         </a>
                     </div>
@@ -314,8 +311,8 @@ TTL retention in DynamoDB</pre>
                 <div class="bg-surface-container-lowest rounded-xl p-10 border border-outline-variant/10">
                     <h3 class="font-headline text-3xl font-bold mb-6">What you can deploy today</h3>
                     <div class="space-y-5 text-on-surface-variant leading-relaxed">
-                        <p>CloudFormation is the primary install path and supports a one-click bootstrap flow hosted from `www.maimons.dev` artifacts.</p>
-                        <p>Terraform also exists for repo-driven infrastructure teams and maps the same core building blocks: Lambda, function URL, DynamoDB, Secrets Manager, Route53, and IAM.</p>
+                        <p>CloudFormation is the supported install path: one bootstrap template deploys the whole stack into your account.</p>
+                        <p>An older Terraform configuration is still in the repository but is no longer maintained.</p>
                         <p>The current setup is a strong fit for internal tools, public-facing services, and multi-region health checks where cost transparency and deployment ownership matter.</p>
                     </div>
                 </div>
@@ -338,7 +335,7 @@ TTL retention in DynamoDB</pre>
                             <span aria-hidden="true" class="material-symbols-outlined text-primary">arrow_outward</span>
                         </a>
                         <a class="flex items-center justify-between p-4 rounded-lg bg-surface-container-high hover:bg-surface-bright transition-colors"
-                            href="https://www.maimons.dev.s3.amazonaws.com/uptime/cloudformation/uptime-bootstrap.yaml" target="_blank" rel="noopener noreferrer">
+                            href="https://github.com/maimon33/uptime/blob/main/cloudformation/uptime-bootstrap.yaml" target="_blank" rel="noopener noreferrer">
                             <span>CloudFormation bootstrap template</span>
                             <span aria-hidden="true" class="material-symbols-outlined text-primary">arrow_outward</span>
                         </a>
@@ -349,26 +346,6 @@ TTL retention in DynamoDB</pre>
 
         <section class="mt-auto py-24 px-8" id="screenshots">
             <div class="max-w-7xl mx-auto flex flex-col gap-6">
-                <h2 class="font-headline text-2xl font-bold tracking-tight text-primary uppercase">Screenshots</h2>
-                <p class="max-w-2xl text-on-surface-variant leading-relaxed">
-                    The page is set up for option 3: a public status surface for visitors, and admin shown through screenshots rather than a public console link. Send a screenshot and I can drop it straight into these slots.
-                </p>
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-                    <div class="rounded-xl border border-dashed border-outline-variant/25 bg-surface-container-low p-8 min-h-[280px] flex flex-col justify-center">
-                        <span aria-hidden="true" class="material-symbols-outlined text-secondary text-4xl mb-4">monitoring</span>
-                        <h3 class="font-headline text-2xl font-bold mb-3">Public Status Page</h3>
-                        <p class="text-on-surface-variant leading-relaxed">
-                            Placeholder for the live status surface screenshot. Once you share it, I can swap this block for the real image and add a matching caption.
-                        </p>
-                    </div>
-                    <div class="rounded-xl border border-dashed border-outline-variant/25 bg-surface-container-low p-8 min-h-[280px] flex flex-col justify-center">
-                        <span aria-hidden="true" class="material-symbols-outlined text-primary text-4xl mb-4">admin_panel_settings</span>
-                        <h3 class="font-headline text-2xl font-bold mb-3">Admin Dashboard</h3>
-                        <p class="text-on-surface-variant leading-relaxed">
-                            Placeholder for the private admin UI screenshot. This keeps the operator experience visible without exposing a public admin link.
-                        </p>
-                    </div>
-                </div>
                 <div class="flex gap-12 pt-8 border-t border-outline-variant/20 w-full">
                     <a class="font-label text-sm tracking-[0.2em] text-on-surface hover:text-primary transition-colors flex items-center gap-2"
                         href="https://github.com/maimon33" target="_blank" rel="noopener noreferrer">
