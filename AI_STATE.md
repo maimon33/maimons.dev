@@ -5,7 +5,7 @@
 - Static multi-page HTML styled with Tailwind CSS v3 (CLI build), deployed to S3 (`www.maimons.dev`) via GitHub Actions.
 
 ## Key files
-- `index.html` — home page. Sections: projects (`#architecture`), Tools (`#tools`), Off the clock (`#off-the-clock`: hobby apps — Cookbook, Games, Piano — whose cards open the live site, no detail page).
+- `index.html` — home page. Sections: projects (`#architecture`), Tools (`#tools`), Off the clock (`#off-the-clock`: hobby apps — Cookbook, Games, Piano, do — whose cards open the live site, no detail page).
 - `*.html` (others) — project detail pages, self-contained.
 - `src/input.css` — Tailwind entry + shared CSS: default color/radius variables, `color-scheme`, cross-document view transitions.
 - `tailwind.config.js` — maps every color token to `rgb(var(--c-<name>) / <alpha-value>)` and radii to `var(--r*)`.
