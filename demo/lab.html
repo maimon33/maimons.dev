@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Lab | Assi Maimon</title>
+    <meta
+        name="description"
+        content="Apps Assi Maimon builds off the clock: a recipe book, a piano trainer, games and more." />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#131313" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="maimons.dev" />
+    <meta property="og:title" content="Lab | Assi Maimon" />
+    <meta property="og:description" content="Apps Assi Maimon builds off the clock: a recipe book, a piano trainer, games and more." />
+    <meta property="og:url" content="https://www.maimons.dev/demo/lab.html" />
+    <meta property="og:image" content="https://www.maimons.dev/images/3d-logo.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png" />
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=arrow_forward,architecture,arrow_outward,bolt,call,celebration,cloud_sync,construction,deployed_code,edit_note,explore,extension,lock,mail,mark_email_read,monitoring,open_in_new,piano,restaurant_menu,rocket_launch,schedule,settings_backup_restore,shield_person,shield_with_heart,sports_esports&amp;display=block" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css" />
+    <style>
+        @media (prefers-reduced-motion: no-preference) {
+            html {
+                scroll-behavior: smooth;
+            }
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .commit-pulse {
+            position: relative;
+        }
+
+        .commit-pulse::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: #4edea3;
+            border-radius: 50%;
+            opacity: 0.4;
+            transform: scale(1);
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .commit-pulse::after {
+                animation: pulse 2s infinite;
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                opacity: 0.4;
+            }
+
+            100% {
+                transform: scale(2.5);
+                opacity: 0;
+            }
+        }
+
+        .glass-panel {
+            background: rgba(53, 53, 52, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+        .dead-zone-placeholder {
+            background: linear-gradient(135deg, rgba(77,142,255,0.04) 0%, rgba(78,222,163,0.04) 100%);
+            border: 1px dashed rgba(173,198,255,0.12);
+        }
+
+        a:focus-visible {
+            outline: 2px solid #adc6ff;
+            outline-offset: 4px;
+            border-radius: 0.25rem;
+        }
+    </style>
+    <script type="speculationrules">
+        {"prerender": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+</head>
+
+<body
+    class="bg-background text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
+    <!-- NAV -->
+    <nav class="sticky top-0 z-50 border-b border-outline-variant/10 bg-background/85 backdrop-blur-xl" aria-label="Primary navigation">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+            <a class="flex items-center gap-3 hover:text-primary transition-colors" href="index.html#top">
+                <span class="font-headline font-bold tracking-tight">AM</span>
+                <span class="hidden sm:inline font-label text-[11px] tracking-[0.2em] uppercase text-outline">Assi Maimon</span>
+            </a>
+            <div class="flex items-center gap-4 sm:gap-7 font-label text-[11px] sm:text-xs tracking-[0.16em] uppercase text-outline">
+                <a class="hidden md:inline hover:text-primary transition-colors" href="index.html#help">Services</a>
+                <a class="hidden md:inline hover:text-primary transition-colors" href="index.html#engagements">How I work</a>
+                <a class="hidden sm:inline hover:text-primary transition-colors" href="index.html#experience">Experience</a>
+                <a class="hover:text-primary transition-colors" href="projects.html">Projects</a>
+                <a class="px-4 py-2 rounded-lg border border-primary/40 text-primary hover:bg-primary/10 transition-colors" href="index.html#contact">Let's talk</a>
+            </div>
+        </div>
+    </nav>
+    <!-- /NAV -->
+    <main class="flex-1 flex flex-col">
+        <header class="px-5 sm:px-8 pt-16 sm:pt-20 md:pt-24 max-w-7xl mx-auto w-full">
+            <p class="font-label text-xs tracking-[0.2em] uppercase text-secondary mb-4">Lab</p>
+            <h1 class="font-headline text-4xl sm:text-5xl md:text-6xl font-bold tracking-tighter mb-6">Off the clock.</h1>
+            <p class="max-w-3xl text-on-surface-variant text-base sm:text-lg leading-relaxed">Apps I build for fun and to try out new ideas, several of them with AI in the loop. Not client work, but the same habit: see a problem, build something for it.</p>
+        </header>
+        <section class="py-16 sm:py-20 px-5 sm:px-8 max-w-7xl mx-auto w-full" id="off-the-clock">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cookbook -->
+                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
+                    <div>
+                        <div class="mb-6 flex justify-between items-start">
+                            <div class="p-3 bg-surface-container-high rounded-lg text-tertiary">
+                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">restaurant_menu</span>
+                            </div>
+                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
+                        </div>
+                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-tertiary transition-colors">Cookbook</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                            A Hebrew-first recipe app that installs on your phone: instant search, cook mode with timers, a screen that stays awake, and AI help for importing and translating recipes.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">PWA</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Node</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Claude AI</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+                        <a href="https://cookbook.maimons.dev/" target="_blank" rel="noopener noreferrer"
+                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
+                            Open Page
+                        </a>
+                        <a href="https://github.com/maimon33/cookbook" target="_blank" rel="noopener noreferrer"
+                            class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">
+                            GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Games -->
+                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
+                    <div>
+                        <div class="mb-6 flex justify-between items-start">
+                            <div class="p-3 bg-surface-container-high rounded-lg text-secondary">
+                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">sports_esports</span>
+                            </div>
+                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
+                        </div>
+                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-secondary transition-colors">Games</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                            A small arcade of browser games and playful experiments built around fast feedback and simple mechanics.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Games</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Browser</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+                        <a href="https://games.maimons.dev/" target="_blank" rel="noopener noreferrer"
+                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
+                            Open Page
+                        </a>
+                    </div>
+                </div>
+                <!-- Piano -->
+                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
+                    <div>
+                        <div class="mb-6 flex justify-between items-start">
+                            <div class="p-3 bg-surface-container-high rounded-lg text-tertiary">
+                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">piano</span>
+                            </div>
+                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
+                        </div>
+                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-tertiary transition-colors">Piano</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                            A focused music workspace for piano practice, exploration, and lightweight interactive playing in the browser.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Music</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Interactive</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+                        <a href="https://piano.maimons.dev/" target="_blank" rel="noopener noreferrer"
+                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
+                            Open Page
+                        </a>
+                    </div>
+                </div>
+                <!-- do -->
+                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
+                    <div>
+                        <div class="mb-6 flex justify-between items-start">
+                            <div class="p-3 bg-surface-container-high rounded-lg text-secondary">
+                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">explore</span>
+                            </div>
+                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
+                        </div>
+                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-secondary transition-colors">do.</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                            "What should we do?" A Hebrew/English phone app that suggests events, places, food and movies that fit your free time, company, budget, the weather and the calendar.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">PWA</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Node</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Claude AI</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+                        <a href="https://do.maimons.dev/" target="_blank" rel="noopener noreferrer"
+                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
+                            Open Page
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- FOOTER -->
+    <footer class="border-t border-outline-variant/15 w-full">
+        <div class="flex flex-col md:flex-row justify-between items-center w-full px-5 sm:px-8 py-10 max-w-7xl mx-auto gap-4 sm:gap-6 text-center md:text-left">
+            <div class="font-headline text-sm tracking-tight">
+                <span class="font-bold">© 2026 Assi Maimon</span>
+                <span class="text-outline"> · Independent infrastructure &amp; DevOps consulting</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 sm:gap-8 font-headline text-sm tracking-tight text-on-surface/60">
+                <a class="hover:text-primary transition-colors" href="projects.html">Projects</a>
+                <a class="hover:text-primary transition-colors" href="lab.html">Lab</a>
+                <a class="hover:text-primary transition-colors" href="https://github.com/maimon33" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="hover:text-primary transition-colors" href="https://www.linkedin.com/in/assi-maimon-00685122/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+    <!-- /FOOTER -->
+</body>
+
+</html>

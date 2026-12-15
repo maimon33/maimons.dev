@@ -36,3 +36,7 @@
 - Icons `celebration`, `restaurant_menu` added to the index icon subset.
 - Open: Tools grid now has 4 cards in a 3-column layout (Settings alone on row 2).
 - 2026-12-03: uptime.html no longer links the S3 quick-create (TLS fails on the dotted bucket host, objects return 403); template links point to GitHub. Screenshot placeholders removed. trufo.html encryption claim now says KMS at rest (app-level content is only base64).
+### 2026-12-16 — Business redesign preview at /demo (branch `business-redesign`, uncommitted)
+- New landing page lives in `demo/` (index, projects, lab) and is served at https://www.maimons.dev/demo/ once merged; root pages are unchanged. Demo pages use `../` for styles, images and project detail pages, and carry `noindex`.
+- `tailwind.config.js` content now includes `./demo/*.html`.
+- Demo contact form posts to the reusable Lambda in the `lambdas` repo (`contact-form/`). Turn it on by setting `data-endpoint` (Terraform output `endpoint_url`) and `data-sitekey` (hCaptcha) on `#contact-form`; until then it tells visitors to email.
