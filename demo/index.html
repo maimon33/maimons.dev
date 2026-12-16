@@ -356,7 +356,7 @@
                         LinkedIn<span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
                     </a>
                 </div>
-                        <!-- Contact form: set data-endpoint (Terraform output endpoint_url) and data-sitekey (hCaptcha) to turn it on -->
+                        <!-- Contact form: endpoint is the contact-form-maimons-dev Lambda (lambdas repo), site key is hCaptcha (public by design) -->
             <div class="max-w-2xl mx-auto mt-16 text-left">
                 <div class="flex items-center gap-4 mb-8" aria-hidden="true">
                     <span class="h-px flex-1 bg-outline-variant/30"></span>
@@ -364,7 +364,7 @@
                     <span class="h-px flex-1 bg-outline-variant/30"></span>
                 </div>
                 <form id="contact-form" class="bg-surface-container-low rounded-xl border border-outline-variant/15 p-6 sm:p-8 space-y-5" novalidate
-                    data-endpoint="" data-sitekey="">
+                    data-endpoint="https://eq54xurrhg.execute-api.eu-central-1.amazonaws.com/contact" data-sitekey="624e5b00-868e-418c-8c60-a2e2dd522c48">
                     <div class="grid sm:grid-cols-2 gap-5">
                         <label class="block">
                             <span class="font-label text-[11px] tracking-[0.16em] uppercase text-outline">Name</span>
