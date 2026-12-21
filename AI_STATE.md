@@ -27,6 +27,12 @@
 - Each page has `color-scheme`/`theme-color` meta, OG/Twitter tags, and a `speculationrules` prerender (moderate) for same-origin links.
 - Images: local WebP with explicit `width`/`height`; hero image has `fetchpriority="high"`; below-fold images `loading="lazy"`.
 
+## Home page patterns (2026-12-21)
+- Accent colours: each section sets `style="--accent: var(--c-<token>)"`; `.eyebrow`, `.icon-tile`, `.card-accent`, `.swipe-hint`, timeline dots and the section menu read `rgb(var(--accent))`. New tokens `--c-violet`, `--c-rose` (src/input.css + tailwind.config.js colorNames).
+- Mobile: no horizontal carousels (tried and rejected: they made the page feel wider than the screen). Everything stacks vertically. Service cards are `<details class="svc" data-desktop-open>`: one tappable row on phones, full card from 768px. `<details data-desktop-open>` blocks are forced open at >=768px by the inline script (`data-mobile-open` keeps one open on phones). `.hide-mobile` hides decorative bits below 640px.
+- No sideways scrolling: `html, body { overflow-x: clip }` in src/input.css (all pages). hCaptcha uses `data-size="compact"` below 400px; the honeypot uses `.honeypot` (clip-path), not a far-off-screen offset.
+- `#section-nav`: floating section menu with IntersectionObserver scroll-spy; bottom pill below 1440px, right-side dot rail at >=1440px; appears after the hero, hides while typing in the contact form on phones. When adding a home section, add it here too.
+
 ## Decisions
 - `font-size-adjust` was tried for font-fallback stability and removed: values from font metadata shrank the loaded fonts in Chrome and the inherited value shrank icons.
 - `images/3d-logo.jpeg` is kept for `og:image` (broadest crawler support); `favicon.jpeg` is no longer referenced.

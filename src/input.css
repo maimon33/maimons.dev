@@ -50,11 +50,26 @@
     --c-outline-variant: 66 71 84;
     --c-surface-dim: 19 19 19;
     --c-on-secondary-fixed: 0 33 19;
+    --c-violet: 196 167 255;
+    --c-rose: 255 170 200;
     --r: 0.125rem;
     --r-lg: 0.25rem;
     --r-xl: 0.5rem;
     --r-full: 0.75rem;
     color-scheme: dark;
+}
+
+/* Never let anything widen the page sideways (iOS Safari lets you pan into overflow).
+   overflow-x: clip, unlike hidden, keeps position: sticky working. */
+html,
+body {
+    overflow-x: clip;
+}
+
+@supports not (overflow: clip) {
+    body {
+        overflow-x: hidden;
+    }
 }
 
 @media (prefers-reduced-motion: no-preference) {
