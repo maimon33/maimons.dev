@@ -134,26 +134,63 @@
             overflow: hidden;
         }
 
-        /* Swipeable card rows on small screens */
-        .snap-row {
-            scrollbar-width: none;
-            overscroll-behavior-x: contain;
+        @media (max-width: 639px) {
+            .hide-mobile {
+                display: none !important;
+            }
         }
 
-        .snap-row::-webkit-scrollbar {
-            display: none;
-        }
-
-        .swipe-hint {
+        /* Service cards: one tappable row per card on phones, full cards from 768px */
+        .svc-summary {
+            list-style: none;
+            cursor: pointer;
             display: flex;
             align-items: center;
-            gap: 0.25rem;
-            margin-top: 0.75rem;
-            font-family: "Space Grotesk", sans-serif;
-            font-size: 11px;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
+            gap: 0.875rem;
+            padding: 1rem;
+        }
+
+        .svc-summary .icon-tile {
+            flex: none;
+            width: 2.5rem;
+            height: 2.5rem;
+            margin-bottom: 0;
+            font-size: 1.4rem;
+        }
+
+        .chevron {
+            flex: none;
             color: rgb(var(--accent));
+            transition: transform 0.2s;
+        }
+
+        details[open] > summary .chevron {
+            transform: rotate(180deg);
+        }
+
+        @media (min-width: 640px) {
+            .svc-summary {
+                padding: 1.5rem 1.5rem 1rem;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .svc-summary {
+                display: block;
+                cursor: default;
+                padding: 2rem 2rem 0.75rem;
+            }
+
+            .svc-summary .icon-tile {
+                width: 2.75rem;
+                height: 2.75rem;
+                margin-bottom: 1.25rem;
+                font-size: 1.6rem;
+            }
+
+            .svc-summary .chevron {
+                display: none;
+            }
         }
 
         /* Collapsible blocks: plain <details>, opened for desktop by script */
@@ -188,15 +225,6 @@
             list-style: none;
             cursor: pointer;
             padding: 0.5rem 0;
-        }
-
-        .timeline-summary .chevron {
-            color: rgb(var(--accent));
-            transition: transform 0.2s;
-        }
-
-        details[open] > .timeline-summary .chevron {
-            transform: rotate(180deg);
         }
 
         @media (min-width: 640px) {
@@ -462,39 +490,56 @@
                         Companies rarely call because they want "DevOps". They call because something specific is slowing them down or keeping someone up at night.
                     </p>
                 </div>
-                <div class="snap-row flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-px-5 -mx-5 px-5 pb-2 sm:grid sm:grid-cols-2 lg:grid-cols-3 sm:gap-6 sm:overflow-visible sm:mx-0 sm:px-0 sm:pb-0">
-                    <article class="card-accent snap-start shrink-0 w-[85%] sm:w-auto bg-surface-container-lowest rounded-xl border border-outline-variant/10 p-6 sm:p-8" style="--accent: var(--c-secondary)">
-                        <span aria-hidden="true" class="icon-tile material-symbols-outlined">rocket_launch</span>
-                        <h3 class="font-headline text-xl font-bold mb-3">"Nobody really owns our infrastructure."</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed">Deploys depend on one person, environments drift, and production knowledge lives in someone's head. I set up the platform, Infrastructure as Code and CI/CD standards, and the habits that keep it all working.</p>
-                    </article>
-                    <article class="card-accent snap-start shrink-0 w-[85%] sm:w-auto bg-surface-container-lowest rounded-xl border border-outline-variant/10 p-6 sm:p-8" style="--accent: var(--c-tertiary)">
-                        <span aria-hidden="true" class="icon-tile material-symbols-outlined">savings</span>
-                        <h3 class="font-headline text-xl font-bold mb-3">"Our cloud bill keeps growing."</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed">I find where the money actually goes, right-size what's oversized, and make spending visible to the teams who create it, so savings don't creep back.</p>
-                    </article>
-                    <article class="card-accent snap-start shrink-0 w-[85%] sm:w-auto bg-surface-container-lowest rounded-xl border border-outline-variant/10 p-6 sm:p-8" style="--accent: var(--c-primary)">
-                        <span aria-hidden="true" class="icon-tile material-symbols-outlined">deployed_code</span>
-                        <h3 class="font-headline text-xl font-bold mb-3">"Should we be on Kubernetes?"</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed">Sometimes the answer is a well-designed multi-environment Kubernetes platform. Sometimes it's something simpler, like Nomad. I help you choose, then build it.</p>
-                    </article>
-                    <article class="card-accent snap-start shrink-0 w-[85%] sm:w-auto bg-surface-container-lowest rounded-xl border border-outline-variant/10 p-6 sm:p-8" style="--accent: var(--c-violet)">
-                        <span aria-hidden="true" class="icon-tile material-symbols-outlined">monitoring</span>
-                        <h3 class="font-headline text-xl font-bold mb-3">"We find out about problems from customers."</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed">Logs, metrics and alerts your team actually trusts, with Grafana, Loki, Datadog or whatever fits, so incidents get noticed and understood quickly.</p>
-                    </article>
-                    <article class="card-accent snap-start shrink-0 w-[85%] sm:w-auto bg-surface-container-lowest rounded-xl border border-outline-variant/10 p-6 sm:p-8" style="--accent: var(--c-rose)">
-                        <span aria-hidden="true" class="icon-tile material-symbols-outlined">cloud_sync</span>
-                        <h3 class="font-headline text-xl font-bold mb-3">"We have to migrate, and the date is fixed."</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed">On-premise to cloud, cloud to cloud, or VMs to containers. I've moved production to the cloud against a hard launch date, and I plan migrations so the business keeps running throughout.</p>
-                    </article>
-                    <article class="card-accent snap-start shrink-0 w-[85%] sm:w-auto bg-surface-container-lowest rounded-xl border border-outline-variant/10 p-6 sm:p-8" style="--accent: var(--c-secondary)">
-                        <span aria-hidden="true" class="icon-tile material-symbols-outlined">security</span>
-                        <h3 class="font-headline text-xl font-bold mb-3">"Customers are asking about security."</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed">I work with your security lead to harden the platform: access, secrets, network boundaries and audit trails, built into the infrastructure rather than added on top.</p>
-                    </article>
+                <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 sm:gap-6">
+                    <details class="card-accent svc group bg-surface-container-lowest rounded-xl border border-outline-variant/10" style="--accent: var(--c-secondary)" data-desktop-open>
+                        <summary class="svc-summary">
+                            <span aria-hidden="true" class="icon-tile material-symbols-outlined">rocket_launch</span>
+                            <h3 class="font-headline text-base sm:text-lg md:text-xl font-bold leading-snug flex-1">"Nobody really owns our infrastructure."</h3>
+                            <span aria-hidden="true" class="chevron material-symbols-outlined">expand_more</span>
+                        </summary>
+                        <p class="px-4 pb-4 sm:px-6 sm:pb-6 md:px-8 md:pb-8 text-on-surface-variant text-sm leading-relaxed">Deploys depend on one person, environments drift, and production knowledge lives in someone's head. I set up the platform, Infrastructure as Code and CI/CD standards, and the habits that keep it all working.</p>
+                    </details>
+                    <details class="card-accent svc group bg-surface-container-lowest rounded-xl border border-outline-variant/10" style="--accent: var(--c-tertiary)" data-desktop-open>
+                        <summary class="svc-summary">
+                            <span aria-hidden="true" class="icon-tile material-symbols-outlined">savings</span>
+                            <h3 class="font-headline text-base sm:text-lg md:text-xl font-bold leading-snug flex-1">"Our cloud bill keeps growing."</h3>
+                            <span aria-hidden="true" class="chevron material-symbols-outlined">expand_more</span>
+                        </summary>
+                        <p class="px-4 pb-4 sm:px-6 sm:pb-6 md:px-8 md:pb-8 text-on-surface-variant text-sm leading-relaxed">I find where the money actually goes, right-size what's oversized, and make spending visible to the teams who create it, so savings don't creep back.</p>
+                    </details>
+                    <details class="card-accent svc group bg-surface-container-lowest rounded-xl border border-outline-variant/10" style="--accent: var(--c-primary)" data-desktop-open>
+                        <summary class="svc-summary">
+                            <span aria-hidden="true" class="icon-tile material-symbols-outlined">deployed_code</span>
+                            <h3 class="font-headline text-base sm:text-lg md:text-xl font-bold leading-snug flex-1">"Should we be on Kubernetes?"</h3>
+                            <span aria-hidden="true" class="chevron material-symbols-outlined">expand_more</span>
+                        </summary>
+                        <p class="px-4 pb-4 sm:px-6 sm:pb-6 md:px-8 md:pb-8 text-on-surface-variant text-sm leading-relaxed">Sometimes the answer is a well-designed multi-environment Kubernetes platform. Sometimes it's something simpler, like Nomad. I help you choose, then build it.</p>
+                    </details>
+                    <details class="card-accent svc group bg-surface-container-lowest rounded-xl border border-outline-variant/10" style="--accent: var(--c-violet)" data-desktop-open>
+                        <summary class="svc-summary">
+                            <span aria-hidden="true" class="icon-tile material-symbols-outlined">monitoring</span>
+                            <h3 class="font-headline text-base sm:text-lg md:text-xl font-bold leading-snug flex-1">"We find out about problems from customers."</h3>
+                            <span aria-hidden="true" class="chevron material-symbols-outlined">expand_more</span>
+                        </summary>
+                        <p class="px-4 pb-4 sm:px-6 sm:pb-6 md:px-8 md:pb-8 text-on-surface-variant text-sm leading-relaxed">Logs, metrics and alerts your team actually trusts, with Grafana, Loki, Datadog or whatever fits, so incidents get noticed and understood quickly.</p>
+                    </details>
+                    <details class="card-accent svc group bg-surface-container-lowest rounded-xl border border-outline-variant/10" style="--accent: var(--c-rose)" data-desktop-open>
+                        <summary class="svc-summary">
+                            <span aria-hidden="true" class="icon-tile material-symbols-outlined">cloud_sync</span>
+                            <h3 class="font-headline text-base sm:text-lg md:text-xl font-bold leading-snug flex-1">"We have to migrate, and the date is fixed."</h3>
+                            <span aria-hidden="true" class="chevron material-symbols-outlined">expand_more</span>
+                        </summary>
+                        <p class="px-4 pb-4 sm:px-6 sm:pb-6 md:px-8 md:pb-8 text-on-surface-variant text-sm leading-relaxed">On-premise to cloud, cloud to cloud, or VMs to containers. I've moved production to the cloud against a hard launch date, and I plan migrations so the business keeps running throughout.</p>
+                    </details>
+                    <details class="card-accent svc group bg-surface-container-lowest rounded-xl border border-outline-variant/10" style="--accent: var(--c-secondary)" data-desktop-open>
+                        <summary class="svc-summary">
+                            <span aria-hidden="true" class="icon-tile material-symbols-outlined">security</span>
+                            <h3 class="font-headline text-base sm:text-lg md:text-xl font-bold leading-snug flex-1">"Customers are asking about security."</h3>
+                            <span aria-hidden="true" class="chevron material-symbols-outlined">expand_more</span>
+                        </summary>
+                        <p class="px-4 pb-4 sm:px-6 sm:pb-6 md:px-8 md:pb-8 text-on-surface-variant text-sm leading-relaxed">I work with your security lead to harden the platform: access, secrets, network boundaries and audit trails, built into the infrastructure rather than added on top.</p>
+                    </details>
                 </div>
-                <p class="swipe-hint sm:hidden" aria-hidden="true">Swipe for more <span class="material-symbols-outlined text-sm">arrow_forward</span></p>
             </div>
         </section>
 
@@ -507,31 +552,30 @@
                     You always work with me directly: no account managers and no juniors swapped in halfway. Every engagement starts with a conversation about what you actually need.
                 </p>
             </div>
-            <div class="snap-row flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-px-5 -mx-5 px-5 pb-2 sm:-mx-8 sm:px-8 sm:scroll-px-8 lg:grid lg:grid-cols-3 lg:gap-6 lg:overflow-visible lg:mx-0 lg:px-0 lg:pb-0">
-                <article class="card-accent snap-start shrink-0 w-[85%] sm:w-[60%] lg:w-auto bg-surface-container-low rounded-xl border border-outline-variant/15 p-6 sm:p-8 flex flex-col" style="--accent: var(--c-secondary)">
-                    <span aria-hidden="true" class="icon-tile material-symbols-outlined">fact_check</span>
+            <div class="grid gap-4 lg:grid-cols-3 lg:gap-6">
+                <article class="card-accent bg-surface-container-low rounded-xl border border-outline-variant/15 p-5 sm:p-8 flex flex-col" style="--accent: var(--c-secondary)">
+                    <span aria-hidden="true" class="icon-tile hide-mobile material-symbols-outlined">fact_check</span>
                     <p class="font-label text-[11px] tracking-[0.2em] uppercase text-outline mb-2">Short, fixed scope</p>
-                    <h3 class="font-headline text-2xl font-bold mb-4">Infrastructure review</h3>
-                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">An independent look at your cloud, platform, delivery pipeline, costs and risks. You get a written report with a prioritized plan, and I walk your team through it.</p>
-                    <p class="text-sm text-on-surface leading-relaxed mt-auto pt-6 border-t border-outline-variant/15">A good first step, and a low-commitment way to see how I think.</p>
+                    <h3 class="font-headline text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Infrastructure review</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed sm:mb-6">An independent look at your cloud, platform, delivery pipeline, costs and risks. You get a written report with a prioritized plan, and I walk your team through it.</p>
+                    <p class="hide-mobile text-sm text-on-surface leading-relaxed mt-auto pt-6 border-t border-outline-variant/15">A good first step, and a low-commitment way to see how I think.</p>
                 </article>
-                <article class="card-accent card-featured relative snap-start shrink-0 w-[85%] sm:w-[60%] lg:w-auto bg-surface-container-high rounded-xl border border-primary/30 p-6 sm:p-8 flex flex-col" style="--accent: var(--c-primary)">
-                    <span class="absolute top-6 right-6 px-3 py-1 bg-primary/10 text-primary text-[11px] rounded-full font-label uppercase tracking-widest">Most common</span>
-                    <span aria-hidden="true" class="icon-tile material-symbols-outlined">handshake</span>
+                <article class="card-accent card-featured relative bg-surface-container-high rounded-xl border border-primary/30 p-5 sm:p-8 flex flex-col" style="--accent: var(--c-primary)">
+                    <span class="self-start sm:absolute sm:top-6 sm:right-6 mb-3 sm:mb-0 px-3 py-1 bg-primary/10 text-primary text-[11px] rounded-full font-label uppercase tracking-widest">Most common</span>
+                    <span aria-hidden="true" class="icon-tile hide-mobile material-symbols-outlined">handshake</span>
                     <p class="font-label text-[11px] tracking-[0.2em] uppercase text-outline mb-2">Ongoing, monthly</p>
-                    <h3 class="font-headline text-2xl font-bold mb-4">Fractional head of infrastructure</h3>
-                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">Senior infrastructure leadership without a full-time hire. I join your team for a fixed part of each month: architecture decisions, hands-on work, reviews, and a second opinion for your CTO whenever it's needed.</p>
-                    <p class="text-sm text-on-surface leading-relaxed mt-auto pt-6 border-t border-outline-variant/15">Over time I build real context on your systems and your team, which makes the advice better every month.</p>
+                    <h3 class="font-headline text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Fractional head of infrastructure</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed sm:mb-6">Senior infrastructure leadership without a full-time hire. I join your team for a fixed part of each month: architecture decisions, hands-on work, reviews, and a second opinion for your CTO whenever it's needed.</p>
+                    <p class="hide-mobile text-sm text-on-surface leading-relaxed mt-auto pt-6 border-t border-outline-variant/15">Over time I build real context on your systems and your team, which makes the advice better every month.</p>
                 </article>
-                <article class="card-accent snap-start shrink-0 w-[85%] sm:w-[60%] lg:w-auto bg-surface-container-low rounded-xl border border-outline-variant/15 p-6 sm:p-8 flex flex-col" style="--accent: var(--c-tertiary)">
-                    <span aria-hidden="true" class="icon-tile material-symbols-outlined">construction</span>
+                <article class="card-accent bg-surface-container-low rounded-xl border border-outline-variant/15 p-5 sm:p-8 flex flex-col" style="--accent: var(--c-tertiary)">
+                    <span aria-hidden="true" class="icon-tile hide-mobile material-symbols-outlined">construction</span>
                     <p class="font-label text-[11px] tracking-[0.2em] uppercase text-outline mb-2">Defined project</p>
-                    <h3 class="font-headline text-2xl font-bold mb-4">Hands-on project</h3>
-                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">A specific piece of work with a clear goal: a migration, a new Kubernetes or Nomad platform, an observability rollout, or a cost-reduction effort.</p>
-                    <p class="text-sm text-on-surface leading-relaxed mt-auto pt-6 border-t border-outline-variant/15">Scoped up front and delivered by me, with documentation your team can own afterwards.</p>
+                    <h3 class="font-headline text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Hands-on project</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed sm:mb-6">A specific piece of work with a clear goal: a migration, a new Kubernetes or Nomad platform, an observability rollout, or a cost-reduction effort.</p>
+                    <p class="hide-mobile text-sm text-on-surface leading-relaxed mt-auto pt-6 border-t border-outline-variant/15">Scoped up front and delivered by me, with documentation your team can own afterwards.</p>
                 </article>
             </div>
-            <p class="swipe-hint lg:hidden" aria-hidden="true">Swipe for more <span class="material-symbols-outlined text-sm">arrow_forward</span></p>
             <details class="group mt-6 rounded-xl border border-outline-variant/15 md:border-0" data-desktop-open>
                 <summary class="md:hidden cursor-pointer list-none flex items-center justify-between gap-4 p-5 font-label text-xs tracking-[0.16em] uppercase text-on-surface">
                     What to expect, and what I don't do
@@ -650,27 +694,26 @@
                     All projects <span aria-hidden="true" class="material-symbols-outlined text-base">arrow_forward</span>
                 </a>
             </div>
-            <div class="snap-row flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-px-5 -mx-5 px-5 pb-2 sm:-mx-8 sm:px-8 sm:scroll-px-8 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:mx-0 md:px-0 md:pb-0">
-                <a href="uptime.html" class="card-accent group snap-start shrink-0 w-[85%] sm:w-[60%] md:w-auto bg-surface-container-lowest rounded-xl border border-outline-variant/15 transition-colors p-6 sm:p-8 flex flex-col" style="--accent: var(--c-secondary)">
-                    <span aria-hidden="true" class="icon-tile material-symbols-outlined">monitoring</span>
-                    <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-secondary transition-colors">Uptime</h3>
-                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">Uptime monitoring that runs entirely in your own AWS account: regional Lambda checks, a public status page and a private admin UI. No third-party SaaS seeing your endpoints.</p>
+            <div class="grid gap-4 md:grid-cols-3 md:gap-6">
+                <a href="uptime.html" class="card-accent group bg-surface-container-lowest rounded-xl border border-outline-variant/15 transition-colors p-5 sm:p-8 flex flex-col" style="--accent: var(--c-secondary)">
+                    <span aria-hidden="true" class="icon-tile hide-mobile material-symbols-outlined">monitoring</span>
+                    <h3 class="font-headline text-xl sm:text-2xl font-bold mb-2 sm:mb-3 group-hover:text-secondary transition-colors">Uptime</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-4 sm:mb-6">Uptime monitoring that runs entirely in your own AWS account: regional Lambda checks, a public status page and a private admin UI. No third-party SaaS seeing your endpoints.</p>
                     <span class="mt-auto font-label text-[11px] tracking-widest uppercase text-outline">Serverless · Multi-region · Open source</span>
                 </a>
-                <a href="trufo.html" class="card-accent group snap-start shrink-0 w-[85%] sm:w-[60%] md:w-auto bg-surface-container-lowest rounded-xl border border-outline-variant/15 transition-colors p-6 sm:p-8 flex flex-col" style="--accent: var(--c-primary)">
-                    <span aria-hidden="true" class="icon-tile material-symbols-outlined">shield_with_heart</span>
-                    <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-primary transition-colors">Trufo</h3>
-                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">A safer way to share passwords and secrets than pasting them into chat: one-time links that expire. A live product on a small serverless AWS footprint, with browser extensions.</p>
+                <a href="trufo.html" class="card-accent group bg-surface-container-lowest rounded-xl border border-outline-variant/15 transition-colors p-5 sm:p-8 flex flex-col" style="--accent: var(--c-primary)">
+                    <span aria-hidden="true" class="icon-tile hide-mobile material-symbols-outlined">shield_with_heart</span>
+                    <h3 class="font-headline text-xl sm:text-2xl font-bold mb-2 sm:mb-3 group-hover:text-primary transition-colors">Trufo</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-4 sm:mb-6">A safer way to share passwords and secrets than pasting them into chat: one-time links that expire. A live product on a small serverless AWS footprint, with browser extensions.</p>
                     <span class="mt-auto font-label text-[11px] tracking-widest uppercase text-outline">Security · Live at trufo.maimons.dev</span>
                 </a>
-                <a href="kube-man.html" class="card-accent group snap-start shrink-0 w-[85%] sm:w-[60%] md:w-auto bg-surface-container-lowest rounded-xl border border-outline-variant/15 transition-colors p-6 sm:p-8 flex flex-col" style="--accent: var(--c-violet)">
-                    <span aria-hidden="true" class="icon-tile material-symbols-outlined">deployed_code</span>
-                    <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-violet transition-colors">KubeMan</h3>
-                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">One console for day-to-day Kubernetes operations: resources, shell commands, traffic, events and saved views in a single place instead of ten terminal tabs.</p>
+                <a href="kube-man.html" class="card-accent group bg-surface-container-lowest rounded-xl border border-outline-variant/15 transition-colors p-5 sm:p-8 flex flex-col" style="--accent: var(--c-violet)">
+                    <span aria-hidden="true" class="icon-tile hide-mobile material-symbols-outlined">deployed_code</span>
+                    <h3 class="font-headline text-xl sm:text-2xl font-bold mb-2 sm:mb-3 group-hover:text-violet transition-colors">KubeMan</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-4 sm:mb-6">One console for day-to-day Kubernetes operations: resources, shell commands, traffic, events and saved views in a single place instead of ten terminal tabs.</p>
                     <span class="mt-auto font-label text-[11px] tracking-widest uppercase text-outline">Kubernetes · Operations · Open source</span>
                 </a>
             </div>
-            <p class="swipe-hint md:hidden" aria-hidden="true">Swipe for more <span class="material-symbols-outlined text-sm">arrow_forward</span></p>
         </section>
 
         <!-- About -->
