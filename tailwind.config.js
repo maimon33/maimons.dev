@@ -7,7 +7,7 @@ const colorNames = [
     "outline", "error-container", "tertiary-fixed-dim", "surface-bright", "inverse-surface",
     "on-tertiary-container", "primary-fixed", "secondary", "surface-container", "surface", "tertiary",
     "secondary-fixed-dim", "on-primary-container", "surface-container-low", "on-secondary", "inverse-primary",
-    "on-tertiary-fixed", "primary-fixed-dim", "on-surface", "outline-variant", "surface-dim", "on-secondary-fixed",
+    "on-tertiary-fixed", "primary-fixed-dim", "on-surface", "outline-variant", "surface-dim", "on-secondary-fixed", "violet", "rose",
 ];
 
 /** Colors and radii are CSS variables (defaults in src/input.css) so project pages can re-theme via :root. */
