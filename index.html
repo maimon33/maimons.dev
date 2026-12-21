@@ -119,9 +119,25 @@
             border-left: 3px solid rgb(var(--c-tertiary) / 0.7);
         }
 
+        /* Spam-trap field: hidden from people without moving it off-screen */
+        .honeypot {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip-path: inset(50%);
+            white-space: nowrap;
+        }
+
+        #contact-captcha {
+            max-width: 100%;
+            overflow: hidden;
+        }
+
         /* Swipeable card rows on small screens */
         .snap-row {
             scrollbar-width: none;
+            overscroll-behavior-x: contain;
         }
 
         .snap-row::-webkit-scrollbar {
@@ -230,6 +246,7 @@
         }
 
         .section-nav ul {
+            overscroll-behavior-x: contain;
             display: flex;
             gap: 0.125rem;
             padding: 0.375rem;
@@ -728,7 +745,7 @@
                             class="mt-2 w-full rounded-lg bg-surface-container-lowest border border-outline-variant/30 px-4 py-3 text-on-surface placeholder:text-outline/60 focus:outline-none focus:border-primary"></textarea>
                     </label>
                     <!-- Honeypot: hidden from people; bots that fill it are silently dropped -->
-                    <div aria-hidden="true" class="absolute -left-[10000px] w-px h-px overflow-hidden">
+                    <div aria-hidden="true" class="honeypot">
                         <label>Website <input name="website" tabindex="-1" autocomplete="off" /></label>
                     </div>
                     <div id="contact-captcha"></div>
@@ -754,6 +771,8 @@
                         widget.className = 'h-captcha';
                         widget.dataset.sitekey = sitekey;
                         widget.dataset.theme = 'dark';
+                        // The normal widget is ~303px wide and overflows narrow phones; compact is 164px.
+                        widget.dataset.size = matchMedia('(max-width: 400px)').matches ? 'compact' : 'normal';
                         document.getElementById('contact-captcha').append(widget);
                         const script = document.createElement('script');
                         script.src = 'https://js.hcaptcha.com/1/api.js';
