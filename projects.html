@@ -21,7 +21,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=arrow_forward,architecture,arrow_outward,bolt,call,celebration,cloud_sync,construction,deployed_code,edit_note,explore,extension,lock,mail,mark_email_read,monitoring,open_in_new,piano,restaurant_menu,rocket_launch,schedule,settings_backup_restore,shield_person,shield_with_heart,sports_esports&amp;display=block" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=arrow_forward,architecture,arrow_outward,bolt,call,celebration,cloud_sync,construction,deployed_code,edit_note,explore,extension,lock,mail,mark_email_read,monitoring,notifications_active,open_in_new,piano,restaurant_menu,rocket_launch,schedule,settings_backup_restore,shield_person,shield_with_heart,sports_esports&amp;display=block" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <style>
         @media (prefers-reduced-motion: no-preference) {
@@ -341,6 +341,36 @@
                             Read More
                         </a>
                         <a href="https://github.com/maimon33/always-clock" target="_blank" rel="noopener noreferrer"
+                            class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">
+                            GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Threads -->
+                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
+                    <div>
+                        <div class="mb-6 flex justify-between items-start">
+                            <div class="p-3 bg-surface-container-high rounded-lg text-secondary">
+                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">notifications_active</span>
+                            </div>
+                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
+                        </div>
+                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-secondary transition-colors">Threads</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                            An always-visible list of what you left running: terminal tabs, browser tabs, Claude Code sessions. Rings when one finishes, fails or needs you.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Electron</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Claude Code</span>
+                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">MIT</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+                        <a href="threads.html"
+                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
+                            Read More
+                        </a>
+                        <a href="https://github.com/maimon33/threads" target="_blank" rel="noopener noreferrer"
                             class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">
                             GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
                         </a>

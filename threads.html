@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Threads | Always-Visible Working Memory for Your Desktop</title>
+    <meta name="description" content="Threads pins terminal tabs, browser tabs, apps and Claude Code sessions to an always-visible list, and rings a bell when they finish, fail or need you." />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#131313" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="maimons.dev" />
+    <meta property="og:title" content="Threads | Always-Visible Working Memory for Your Desktop" />
+    <meta property="og:description" content="Threads pins terminal tabs, browser tabs, apps and Claude Code sessions to an always-visible list, and rings a bell when they finish, fail or need you." />
+    <meta property="og:url" content="https://www.maimons.dev/threads.html" />
+    <meta property="og:image" content="https://www.maimons.dev/images/3d-logo.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=arrow_outward,extension,lock,notifications_active,push_pin,smart_toy,terminal,tune&amp;display=block" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .commit-pulse {
+            position: relative;
+        }
+
+        .commit-pulse::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: #4edea3;
+            opacity: 0.4;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .commit-pulse::after {
+                animation: pulse 2s infinite;
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: translate(-50%, -50%) scale(1);
+                opacity: 0.4;
+            }
+
+            100% {
+                transform: translate(-50%, -50%) scale(2.5);
+                opacity: 0;
+            }
+        }
+
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+    <script type="speculationrules">
+        {"prerender": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+</head>
+
+<body class="selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
+    <nav class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-8 py-6 pointer-events-none">
+        <div class="flex items-center gap-2 pointer-events-auto">
+            <a class="text-sm font-label font-medium tracking-widest text-on-surface/60 hover:text-primary transition-colors uppercase"
+                href="projects.html">← Projects</a>
+            <span class="text-on-surface/20 mx-2">/</span>
+            <span aria-current="page" class="font-headline font-bold text-lg tracking-tighter text-on-surface">Threads</span>
+        </div>
+        <div class="pointer-events-auto">
+            <a class="text-sm font-label font-medium tracking-widest text-primary hover:text-primary-container transition-colors uppercase"
+                href="https://github.com/maimon33/threads">
+                Repository
+            </a>
+        </div>
+    </nav>
+    <main class="flex-1 flex flex-col">
+        <section class="relative pt-32 pb-16 px-8 max-w-7xl mx-auto w-full flex flex-col items-start gap-8">
+            <div class="flex items-center gap-3">
+                <div class="w-2 h-2 rounded-full bg-secondary commit-pulse"></div>
+                <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Desktop app • macOS, Windows, Linux</span>
+            </div>
+            <h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tight text-on-surface max-w-4xl leading-[1.1]">
+                Working memory for everything you left running.
+            </h1>
+            <p class="font-body text-lg text-outline max-w-2xl leading-relaxed">
+                Threads keeps a short, always-visible list of what you have in flight: terminal tabs, browser tabs,
+                apps, Claude Code sessions, or just a train of thought. It rings a bell when one finishes, fails, needs
+                you, or sits idle too long, and one click takes you back to it.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-2">
+                <a class="bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed px-8 py-4 rounded-lg font-label font-bold tracking-wide hover:opacity-90 transition-opacity flex items-center gap-2"
+                    href="https://github.com/maimon33/threads">
+                    View on GitHub
+                    <span aria-hidden="true" class="material-symbols-outlined text-sm">arrow_outward</span>
+                </a>
+            </div>
+        </section>
+        <section class="px-8 pb-24 overflow-hidden">
+            <div class="max-w-6xl mx-auto relative">
+                <div class="absolute -top-40 -right-40 w-96 h-96 bg-primary/5 blur-[120px] rounded-full"></div>
+                <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-secondary/5 blur-[120px] rounded-full"></div>
+                <img alt="The Threads strip in dark and light themes, one thread expanded to show its state and link, and the collapsed bubble with a count"
+                    class="relative w-full h-auto rounded-xl outline outline-1 outline-outline-variant/20"
+                    src="images/threads-hero.webp" width="1600" height="900" fetchpriority="high" />
+            </div>
+        </section>
+        <section class="bg-surface-container-low py-32 px-8">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-16 items-start">
+                <div class="md:col-span-7">
+                    <h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-6">Watchers do the remembering.</h2>
+                    <p class="font-body text-on-surface-variant leading-relaxed mb-10">
+                        Each thread can be linked to something that reports back. Watchers send events to a local,
+                        token-protected API, and a burst of them gives one bell, not ten.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                        <div class="flex items-start gap-4">
+                            <span aria-hidden="true" class="material-symbols-outlined text-secondary pt-1">terminal</span>
+                            <div>
+                                <h3 class="font-headline font-bold text-on-surface">Terminals</h3>
+                                <p class="text-sm text-outline">Exit codes, killed processes, password and y/n prompts. Pin the current iTerm or Terminal tab in one click.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span aria-hidden="true" class="material-symbols-outlined text-secondary pt-1">smart_toy</span>
+                            <div>
+                                <h3 class="font-headline font-bold text-on-surface">Claude Code</h3>
+                                <p class="text-sm text-outline">Hooks pin each session and ring when Claude needs approval or finishes its turn.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span aria-hidden="true" class="material-symbols-outlined text-primary pt-1">extension</span>
+                            <div>
+                                <h3 class="font-headline font-bold text-on-surface">Browser tabs</h3>
+                                <p class="text-sm text-outline">A Chrome extension reports page loads, HTTP errors, finished downloads and page changes.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span aria-hidden="true" class="material-symbols-outlined text-primary pt-1">push_pin</span>
+                            <div>
+                                <h3 class="font-headline font-bold text-on-surface">Anything else</h3>
+                                <p class="text-sm text-outline">A watcher is one small file, and any script can post an event with <code class="font-label">threads event</code>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:col-span-5 flex justify-center">
+                    <img alt="An expanded thread: a State dropdown on Auto, Linked to an iTerm tab, and a Still on it button"
+                        class="w-full max-w-[340px] h-auto rounded-xl outline outline-1 outline-outline-variant/20"
+                        src="images/threads-expanded.webp" width="680" height="940" loading="lazy" />
+                </div>
+            </div>
+        </section>
+        <section class="py-32 px-8">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-surface-container-high p-8 rounded-lg outline outline-1 outline-outline-variant/10">
+                    <span aria-hidden="true" class="material-symbols-outlined text-secondary mb-4 block">notifications_active</span>
+                    <h3 class="font-headline font-bold text-xl mb-2">A bell, not a dashboard</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">Threads show only their names. The one that needs you turns red; done ones fade. Quiet hours and per-thread mutes keep it calm.</p>
+                </div>
+                <div class="bg-surface-container-high p-8 rounded-lg outline outline-1 outline-outline-variant/10">
+                    <span aria-hidden="true" class="material-symbols-outlined text-primary mb-4 block">tune</span>
+                    <h3 class="font-headline font-bold text-xl mb-2">Auto, or yours</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">Watchers set a thread's state. Pick one yourself and it stays until you switch back to Auto.</p>
+                </div>
+                <div class="bg-surface-container-high p-8 rounded-lg outline outline-1 outline-outline-variant/10">
+                    <span aria-hidden="true" class="material-symbols-outlined text-tertiary mb-4 block">lock</span>
+                    <h3 class="font-headline font-bold text-xl mb-2">Local only</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">Everything stays on your machine. The event API listens on 127.0.0.1 behind a token. MIT licensed.</p>
+                </div>
+            </div>
+        </section>
+        <section class="py-24 px-8 text-center bg-surface">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="font-headline text-4xl font-bold text-on-surface mb-6">Install in one line.</h2>
+                <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 mb-10 overflow-x-auto"><code># macOS / Linux
+curl -fsSL https://raw.githubusercontent.com/maimon33/threads/main/install.sh | bash
+
+# Windows (PowerShell)
+irm https://raw.githubusercontent.com/maimon33/threads/main/install.ps1 | iex</code></pre>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a class="w-full sm:w-auto px-10 py-4 bg-surface-container-highest text-primary outline outline-1 outline-outline-variant/15 rounded-lg font-label font-bold hover:bg-surface-bright transition-colors"
+                        href="https://github.com/maimon33/threads/blob/main/docs/INSTALL.md">
+                        Install guide
+                    </a>
+                    <a class="w-full sm:w-auto px-10 py-4 bg-on-background text-background rounded-lg font-label font-bold hover:opacity-90 transition-opacity"
+                        href="https://github.com/maimon33/threads/blob/main/CONTRIBUTING.md">
+                        Write a watcher
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+        <footer class="bg-[#131313] dark:bg-[#131313] border-t border-[#E5E2E1]/15 w-full bottom-0">
+            <div
+                class="flex flex-col md:flex-row justify-between items-center w-full px-8 py-12 max-w-7xl mx-auto gap-4">
+                <span class="text-[#E5E2E1] font-bold font-headline text-sm tracking-tight">© 2026 Assi
+                    Maimon</span>
+                <div class="flex items-center gap-8">
+                    <a class="font-headline text-sm tracking-tight text-[#E5E2E1]/60 hover:text-[#ADC6FF] transition-colors duration-300"
+                        href="https://github.com/maimon33/threads" target="_blank">GitHub</a>
+                    <a class="font-headline text-sm tracking-tight text-[#E5E2E1]/60 hover:text-[#ADC6FF] transition-colors duration-300"
+                        href="https://www.linkedin.com/in/assi-maimon-00685122/" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </footer>
+</body>
+
+</html>
