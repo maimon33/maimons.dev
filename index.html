@@ -5,23 +5,23 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Assi Maimon | DevOps Engineer</title>
+    <title>Assi Maimon | Fractional Head of Infrastructure &amp; DevOps Consultant</title>
     <meta
         name="description"
-        content="Assi Maimon is a DevOps engineer building resilient infrastructure, observability tooling, and open-source cloud automation projects." />
+        content="Independent DevOps and infrastructure consulting. Assi Maimon has run production infrastructure since 2012 and works with a few companies at a time as their hands-on, fractional head of infrastructure." />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#131313" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="maimons.dev" />
-    <meta property="og:title" content="Assi Maimon | DevOps Engineer" />
-    <meta property="og:description" content="Assi Maimon is a DevOps engineer building resilient infrastructure, observability tooling, and open-source cloud automation projects." />
+    <meta property="og:title" content="Assi Maimon | Fractional Head of Infrastructure" />
+    <meta property="og:description" content="The senior infrastructure lead your team doesn't have yet. Independent DevOps, cloud and platform consulting." />
     <meta property="og:url" content="https://www.maimons.dev/" />
     <meta property="og:image" content="https://www.maimons.dev/images/3d-logo.jpeg" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=architecture,arrow_outward,bolt,call,celebration,cloud_sync,construction,deployed_code,edit_note,explore,extension,lock,mail,mark_email_read,monitoring,open_in_new,piano,restaurant_menu,rocket_launch,schedule,settings_backup_restore,shield_person,shield_with_heart,sports_esports&amp;display=block" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=arrow_forward,arrow_outward,block,call,check,cloud_sync,construction,deployed_code,fact_check,format_quote,handshake,mail,monitoring,rocket_launch,savings,security,shield_with_heart&amp;display=block" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <style>
         @media (prefers-reduced-motion: no-preference) {
@@ -30,55 +30,18 @@
             }
         }
 
+        html {
+            scroll-padding-top: 5rem;
+        }
+
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
         }
 
-        .commit-pulse {
-            position: relative;
-        }
-
-        .commit-pulse::after {
-            content: '';
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            background: #4edea3;
-            border-radius: 50%;
-            opacity: 0.4;
-            transform: scale(1);
-        }
-
-        @media (prefers-reduced-motion: no-preference) {
-            .commit-pulse::after {
-                animation: pulse 2s infinite;
-            }
-        }
-
-        @keyframes pulse {
-            0% {
-                transform: scale(1);
-                opacity: 0.4;
-            }
-
-            100% {
-                transform: scale(2.5);
-                opacity: 0;
-            }
-        }
-
-        .glass-panel {
-            background: rgba(53, 53, 52, 0.6);
-            backdrop-filter: blur(20px);
-        }
         .bg-grid {
             background-size: 40px 40px;
             background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
                               linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-        }
-        .dead-zone-placeholder {
-            background: linear-gradient(135deg, rgba(77,142,255,0.04) 0%, rgba(78,222,163,0.04) 100%);
-            border: 1px dashed rgba(173,198,255,0.12);
         }
 
         a:focus-visible {
@@ -94,634 +57,436 @@
 
 <body
     class="bg-background text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
-        <nav class="sticky top-0 z-50 border-b border-outline-variant/10 bg-background/85 backdrop-blur-xl" aria-label="Primary navigation">
-            <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
-                <a class="font-headline font-bold tracking-tight hover:text-primary transition-colors" href="#top">AM</a>
-                <div class="flex items-center gap-5 sm:gap-8 font-label text-[11px] sm:text-xs tracking-[0.16em] uppercase text-outline">
-                    <a class="hover:text-primary transition-colors" href="#architecture">Projects</a>
-                    <a class="hover:text-primary transition-colors" href="#tools">Tools</a>
-                    <a class="hover:text-primary transition-colors" href="#off-the-clock">Fun</a>
-                    <a class="hover:text-primary transition-colors" href="#contact">Contact</a>
-                </div>
+    <!-- NAV -->
+    <nav class="sticky top-0 z-50 border-b border-outline-variant/10 bg-background/85 backdrop-blur-xl" aria-label="Primary navigation">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+            <a class="flex items-center gap-3 hover:text-primary transition-colors" href="index.html#top">
+                <span class="font-headline font-bold tracking-tight">AM</span>
+                <span class="hidden sm:inline font-label text-[11px] tracking-[0.2em] uppercase text-outline">Assi Maimon</span>
+            </a>
+            <div class="flex items-center gap-4 sm:gap-7 font-label text-[11px] sm:text-xs tracking-[0.16em] uppercase text-outline">
+                <a class="hidden md:inline hover:text-primary transition-colors" href="index.html#help">Services</a>
+                <a class="hidden md:inline hover:text-primary transition-colors" href="index.html#engagements">How I work</a>
+                <a class="hidden sm:inline hover:text-primary transition-colors" href="index.html#experience">Experience</a>
+                <a class="hover:text-primary transition-colors" href="projects.html">Projects</a>
+                <a class="px-4 py-2 rounded-lg border border-primary/40 text-primary hover:bg-primary/10 transition-colors" href="index.html#contact">Let's talk</a>
             </div>
-        </nav>
+        </div>
+    </nav>
+    <!-- /NAV -->
     <main class="flex-1 flex flex-col">
-        <!-- Hero Section: The Architect's Entry -->
-        <section class="px-5 sm:px-8 py-16 sm:py-20 md:py-24 min-h-[calc(92svh-4rem)] max-w-7xl mx-auto w-full relative flex items-center" id="top">
-            <div class="flex flex-col md:flex-row gap-12 md:gap-0 items-center w-full">
-                <!-- Left half: text -->
-                <div class="flex-1 md:pr-16 text-center md:text-left">
-                    <!-- Header logo mark -->
-                    <div class="flex items-center justify-center md:justify-start gap-3 mb-10 sm:mb-12">
-                        <div class="w-10 h-10 bg-surface-container-high flex items-center justify-center rounded-lg border border-outline-variant/15">
-                            <span class="font-headline font-bold text-primary tracking-tighter text-xl leading-none">AM</span>
-                        </div>
-                        <span class="font-label text-xs tracking-[0.2em] text-outline uppercase">Assi Maimon</span>
-                    </div>
-                    <h1
-                        class="font-headline text-5xl sm:text-6xl md:text-8xl font-bold tracking-tighter text-on-surface leading-[0.9] mb-6 sm:mb-8">
-                        Assi Maimon
+        <!-- Hero -->
+        <section class="relative w-full overflow-hidden" id="top">
+            <div class="bg-grid absolute inset-0 opacity-40 pointer-events-none" aria-hidden="true"></div>
+            <div class="relative max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-20 md:py-28 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                <div class="lg:col-span-7">
+                    <p class="font-label text-xs tracking-[0.2em] uppercase text-secondary mb-6">Independent infrastructure &amp; DevOps consulting</p>
+                    <h1 class="font-headline text-4xl sm:text-5xl md:text-6xl xl:text-7xl font-bold tracking-tighter leading-[0.95] mb-8">
+                        The senior infrastructure lead your team doesn't have&nbsp;yet.
                     </h1>
-                    <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 mb-8 sm:mb-12">
-                        <div class="w-12 h-[1px] bg-primary"></div>
-                        <p class="font-headline text-base sm:text-lg md:text-xl tracking-[0.18em] text-primary-fixed-dim uppercase">
-                            DevOps Engineer &amp; Open Source Enthusiast
-                        </p>
-                    </div>
-                    <p class="max-w-2xl mx-auto md:mx-0 text-base sm:text-lg text-on-surface-variant leading-relaxed mb-8 sm:mb-10">
-                        I build reliable cloud systems, observability tooling, and automation that help teams ship faster with less operational drag.
+                    <p class="max-w-2xl text-base sm:text-lg text-on-surface-variant leading-relaxed mb-5">
+                        I'm Assi Maimon. I've been running production infrastructure since 2012 — at companies like Imperva, Outbrain and FDNA, and at PayEm, where I built the DevOps function from the ground up.
                     </p>
-                    <div class="flex flex-col sm:flex-row sm:flex-wrap items-center md:items-start justify-center md:justify-start gap-4 sm:gap-6 font-label text-xs sm:text-sm tracking-[0.18em] text-outline">
-                        <a class="flex items-center gap-2 hover:text-primary transition-colors break-all"
-                            href="mailto:assi@maimons.dev">
-                            <span aria-hidden="true" class="material-symbols-outlined text-sm" data-icon="mail">mail</span>
-                            assi@maimons.dev
+                    <p class="max-w-2xl text-base sm:text-lg text-on-surface-variant leading-relaxed mb-10">
+                        Today I work with a small number of companies at a time as their fractional head of infrastructure: I design the platform, do the hands-on work, and stay around for the decisions that come after.
+                    </p>
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
+                        <a href="#contact"
+                            class="text-center font-headline text-sm font-bold tracking-widest uppercase py-3.5 px-8 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
+                            Book an intro call
                         </a>
-                        <a class="flex items-center gap-2 hover:text-primary transition-colors"
-                            href="tel:+972509115551">
-                            <span aria-hidden="true" class="material-symbols-outlined text-sm" data-icon="call">call</span>
-                            +972.50.911.5551
+                        <a href="#engagements"
+                            class="font-label text-sm tracking-widest uppercase text-outline hover:text-primary transition-colors flex items-center justify-center gap-2">
+                            How I work <span aria-hidden="true" class="material-symbols-outlined text-base">arrow_forward</span>
                         </a>
                     </div>
                 </div>
-                <!-- Right half: 3D logo -->
-                <div class="w-full md:w-auto lg:flex items-center justify-center flex-1">
-                    <img
-                        src="images/3d-logo.webp"
-                        width="1024" height="559"
-                        fetchpriority="high"
-                        alt="Maimon Consulting – DevOps · Architecture · Open Source"
-                        class="w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg rounded-2xl object-cover opacity-95"
-                        style="mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 55%, transparent 100%); -webkit-mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 55%, transparent 100%);"
-                    />
-                </div>
+                <!-- At a glance (a portrait photo could go above this card) -->
+                <aside class="lg:col-span-5 bg-surface-container-low/80 backdrop-blur rounded-xl border border-outline-variant/15 p-6 sm:p-8" aria-label="At a glance">
+                    <dl class="divide-y divide-outline-variant/15">
+                        <div class="pb-5">
+                            <dt class="font-label text-[11px] tracking-[0.2em] uppercase text-outline mb-2">In production since</dt>
+                            <dd class="font-headline text-4xl font-bold text-on-surface">2012</dd>
+                        </div>
+                        <div class="py-5">
+                            <dt class="font-label text-[11px] tracking-[0.2em] uppercase text-outline mb-2">Previously at</dt>
+                            <dd class="font-headline text-lg leading-snug text-on-surface">PayEm · Imperva · FDNA · Cloudify · Outbrain · GENBAND</dd>
+                        </div>
+                        <div class="py-5">
+                            <dt class="font-label text-[11px] tracking-[0.2em] uppercase text-outline mb-2">Day to day</dt>
+                            <dd class="text-on-surface-variant leading-relaxed">Kubernetes &amp; Nomad · AWS, GCP &amp; Azure · Terraform &amp; Helm · CI/CD · Datadog &amp; Grafana · FinOps</dd>
+                        </div>
+                        <div class="pt-5">
+                            <dt class="font-label text-[11px] tracking-[0.2em] uppercase text-outline mb-2">Working with</dt>
+                            <dd class="text-on-surface-variant leading-relaxed">Startup founders, CTOs and engineering teams without a senior infrastructure person in-house</dd>
+                        </div>
+                    </dl>
+                </aside>
             </div>
         </section>
-        <!-- Experience & Strategy Section -->
-        <section class="bg-surface-container-low py-20 sm:py-24 px-5 sm:px-8 w-full">
-            <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 md:gap-32">
-                <div class="md:w-1/3">
-                    <h2 class="font-headline text-3xl sm:text-4xl font-bold tracking-tight mb-6">Expertise</h2>
-                    <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed mb-8">
-                        Architecting resilient digital ecosystems through precise automation and cognitive
-                        infrastructure design. Focusing on the intersection of scalability and operational excellence.
+
+        <!-- What I'm brought in for -->
+        <section class="bg-surface-container-low py-20 sm:py-24 md:py-28 px-5 sm:px-8 w-full" id="help">
+            <div class="max-w-7xl mx-auto">
+                <div class="max-w-3xl mb-12 sm:mb-16">
+                    <p class="font-label text-xs tracking-[0.2em] uppercase text-secondary mb-4">What I'm brought in for</p>
+                    <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter mb-6">Usually it starts with one of these.</h2>
+                    <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed">
+                        Companies rarely call because they want "DevOps". They call because something specific is slowing them down or keeping someone up at night.
                     </p>
-                    <div class="space-y-6">
-                        <div class="flex items-start gap-4">
-                            <span aria-hidden="true" class="material-symbols-outlined text-primary"
-                                data-icon="architecture">architecture</span>
-                            <div>
-                                <p class="font-headline font-medium">Infrastructure as Code</p>
-                                <p class="text-sm text-outline">Deterministic deployment cycles</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-4">
-                            <span aria-hidden="true" class="material-symbols-outlined text-primary"
-                                data-icon="cloud_sync">cloud_sync</span>
-                            <div>
-                                <p class="font-headline font-medium">Cloud Orchestration</p>
-                                <p class="text-sm text-outline">Multi-cloud hybrid ecosystems</p>
-                            </div>
-                        </div>
-                    </div>
                 </div>
-                <div class="md:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-px bg-outline-variant/15 rounded-xl overflow-hidden">
-                    <div class="bg-surface-container-low p-6 sm:p-8 md:pr-12">
-                        <h3 class="font-label text-xs uppercase tracking-[0.2em] text-outline mb-6">Code Stack</h3>
-                        <div class="flex flex-wrap gap-3">
-                            <span
-                                class="px-4 py-2 bg-surface-container-high rounded text-sm font-headline border border-outline-variant/10">Python</span>
-                            <span
-                                class="px-4 py-2 bg-surface-container-high rounded text-sm font-headline border border-outline-variant/10">Bash</span>
-                        </div>
-                    </div>
-                    <div class="bg-surface-container-low p-6 sm:p-8 md:pl-12">
-                        <h3 class="font-label text-xs uppercase tracking-[0.2em] text-outline mb-6">Infra Stack</h3>
-                        <div class="flex flex-wrap gap-3"><span
-                                class="px-4 py-2 bg-surface-container-lowest text-secondary-fixed font-headline text-sm rounded border border-secondary/20">AWS</span>
-                            <span
-                                class="px-4 py-2 bg-surface-container-lowest text-secondary-fixed font-headline text-sm rounded border border-secondary/20">GCP</span>
-                            <span
-                                class="px-4 py-2 bg-surface-container-lowest text-secondary-fixed font-headline text-sm rounded border border-secondary/20">Azure</span>
-                            <span
-                                class="px-4 py-2 bg-surface-container-lowest text-secondary-fixed font-headline text-sm rounded border border-secondary/20">k8s</span>
-                            <span
-                                class="px-4 py-2 bg-surface-container-lowest text-secondary-fixed font-headline text-sm rounded border border-secondary/20">Docker</span>
-                            <span
-                                class="px-4 py-2 bg-surface-container-lowest text-secondary-fixed font-headline text-sm rounded border border-secondary/20">Jenkins</span>
-                            <span
-                                class="px-4 py-2 bg-surface-container-lowest text-secondary-fixed font-headline text-sm rounded border border-secondary/20">Terraform</span>
-                            <span
-                                class="px-4 py-2 bg-surface-container-lowest text-secondary-fixed font-headline text-sm rounded border border-secondary/20">Salt</span>
-                            <span
-                                class="px-4 py-2 bg-surface-container-lowest text-secondary-fixed font-headline text-sm rounded border border-secondary/20">Ansible</span>
-                            <span
-                                class="px-4 py-2 bg-surface-container-lowest text-secondary-fixed font-headline text-sm rounded border border-secondary/20">CHEF</span>
-                            <span
-                                class="px-4 py-2 bg-surface-container-lowest text-secondary-fixed font-headline text-sm rounded border border-secondary/20">Github</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Core Infrastructure Projects -->
-        <section class="py-20 sm:py-24 md:py-32 px-5 sm:px-8 max-w-7xl mx-auto w-full" id="architecture">
-            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-4 mb-12 sm:mb-16">
-                <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter">Core Infrastructure Projects</h2>
-                <span class="hidden md:flex font-label text-xs tracking-widest text-outline uppercase items-center gap-2">
-                    <span aria-hidden="true" class="material-symbols-outlined text-xs">rocket_launch</span>
-                    High-Impact / Scale
-                </span>
-            </div>
-            <div class="grid md:grid-cols-12 gap-6">
-                <!-- Uptime Feature Card -->
-                <div class="md:col-span-6 group relative overflow-hidden bg-surface-container-lowest rounded-xl border border-outline-variant/15 p-6 sm:p-8 md:p-10 min-h-[360px] md:min-h-[420px] flex flex-col justify-end">
-                    <div class="absolute top-8 right-8">
-                        <span class="px-3 py-1 bg-secondary/10 text-secondary text-[11px] rounded-full font-label uppercase tracking-widest flex items-center gap-2 backdrop-blur-md">
-                            <span class="w-2 h-2 rounded-full bg-secondary commit-pulse"></span> Active Project
-                        </span>
-                    </div>
-                    <!-- Subtle bg grid -->
-                    <div class="bg-grid absolute inset-0 opacity-30 group-hover:opacity-50 transition-opacity duration-700"></div>
-                    <div class="relative z-10">
-                        <div class="p-3 bg-surface-container-high rounded-lg text-secondary w-fit mb-6">
-                            <span aria-hidden="true" class="material-symbols-outlined text-3xl">monitoring</span>
-                        </div>
-                        <h3 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold mb-4 group-hover:text-primary transition-colors">Uptime</h3>
-                        <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed max-w-lg mb-6">
-                            Self-hosted AWS uptime monitoring with a public status page, private admin UI, and regional Lambda workers running in your own account.
-                        </p>
-                        <div class="flex flex-wrap gap-3 mb-8">
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Python</span>
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">AWS Lambda</span>
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">DynamoDB</span>
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Multi-Region</span>
-                        </div>
-                        <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4 sm:gap-6">
-                            <a href="uptime.html"
-                                class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-3 px-8 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
-                                Read More
-                            </a>
-                            <a href="https://github.com/maimon33/uptime" target="_blank" rel="noopener noreferrer"
-                                class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">
-                                GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="md:col-span-6">
-                    <!-- Trufo Feature Card -->
-                    <div class="group bg-surface-container-high rounded-xl p-6 sm:p-8 md:p-10 min-h-[360px] md:min-h-[420px] border border-outline-variant/15 relative overflow-hidden flex flex-col justify-end">
-                        <div class="absolute top-8 right-8">
-                            <span class="px-3 py-1 bg-primary/10 text-primary text-[11px] rounded-full font-label uppercase tracking-widest flex items-center gap-2 backdrop-blur-md">
-                                <span class="w-2 h-2 rounded-full bg-primary commit-pulse"></span> Active Project
-                            </span>
-                        </div>
-                        <div class="absolute -top-4 -right-4 opacity-10 pointer-events-none">
-                            <span aria-hidden="true" class="material-symbols-outlined text-8xl">shield_with_heart</span>
-                        </div>
-                        <div class="relative z-10">
-                            <div class="p-3 bg-surface-container-lowest rounded-lg text-primary w-fit mb-6">
-                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">shield_with_heart</span>
-                            </div>
-                            <h3 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold mb-4 group-hover:text-primary transition-colors">Trufo</h3>
-                            <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed max-w-lg mb-6">
-                                Secure secrets sharing with one-time access, TTL, browser tooling, and a polished serverless AWS footprint for teams that need fast, auditable delivery of sensitive data.
-                            </p>
-                            <div class="flex flex-wrap gap-3 mb-8">
-                                <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">AWS Lambda</span>
-                                <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">S3</span>
-                                <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Security</span>
-                                <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">SaaS</span>
-                            </div>
-                            <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4">
-                                <a href="trufo.html"
-                                    class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-3 px-8 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
-                                    Read More
-                                </a>
-                                <a href="https://trufo.maimons.dev" target="_blank" rel="noopener noreferrer"
-                                    class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">
-                                    Live App <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
-                                </a>
-                                <a href="https://github.com/maimon33/trufo" target="_blank" rel="noopener noreferrer"
-                                    class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">
-                                    GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- DMARCer Feature Card -->
-                <div class="md:col-span-6 group relative overflow-hidden bg-surface-container-high rounded-xl border border-outline-variant/15 p-6 sm:p-8 md:p-10 min-h-[360px] md:min-h-[420px] flex flex-col justify-end">
-                    <div class="absolute top-8 right-8">
-                        <span class="px-3 py-1 bg-tertiary/10 text-tertiary text-[11px] rounded-full font-label uppercase tracking-widest flex items-center gap-2 backdrop-blur-md">
-                            <span class="w-2 h-2 rounded-full bg-tertiary commit-pulse"></span> Local First
-                        </span>
-                    </div>
-                    <div class="absolute inset-x-8 top-20 grid grid-cols-4 gap-2 opacity-25 group-hover:opacity-45 transition-opacity duration-700" aria-hidden="true">
-                        <span class="h-16 rounded bg-secondary/30"></span>
-                        <span class="h-10 rounded bg-primary/30"></span>
-                        <span class="h-20 rounded bg-tertiary/30"></span>
-                        <span class="h-12 rounded bg-secondary/30"></span>
-                    </div>
-                    <div class="relative z-10">
-                        <div class="p-3 bg-surface-container-lowest rounded-lg text-tertiary w-fit mb-6">
-                            <span aria-hidden="true" class="material-symbols-outlined text-3xl">mark_email_read</span>
-                        </div>
-                        <h3 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold mb-4 group-hover:text-tertiary transition-colors">DMARCer</h3>
-                        <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed max-w-lg mb-6">
-                            A private dashboard for parsing DMARC aggregate reports, checking live SPF and DMARC posture, and optionally importing report attachments from Gmail.
-                        </p>
-                        <div class="flex flex-wrap gap-3 mb-8">
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Node.js</span>
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Docker</span>
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">DNS</span>
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Gmail API</span>
-                        </div>
-                        <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4 sm:gap-6">
-                            <a href="dmarcer.html" class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-3 px-8 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">Read More</a>
-                            <a href="https://github.com/maimon33/dmarcer" target="_blank" rel="noopener noreferrer" class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span></a>
-                        </div>
-                    </div>
-                </div>
-                <!-- KubeMan Feature Card -->
-                <div class="md:col-span-6 group relative overflow-hidden bg-surface-container-lowest rounded-xl border border-outline-variant/15 p-6 sm:p-8 md:p-10 min-h-[360px] md:min-h-[420px] flex flex-col justify-end">
-                    <div class="absolute top-8 right-8">
-                        <span class="px-3 py-1 bg-secondary/10 text-secondary text-[11px] rounded-full font-label uppercase tracking-widest flex items-center gap-2 backdrop-blur-md">
-                            <span class="w-2 h-2 rounded-full bg-secondary commit-pulse"></span> Operations Console
-                        </span>
-                    </div>
-                    <div class="absolute right-8 top-20 grid grid-cols-2 gap-3 opacity-20 group-hover:opacity-40 transition-opacity duration-700" aria-hidden="true">
-                        <span class="w-16 h-16 rounded-xl border border-secondary bg-secondary/10"></span>
-                        <span class="w-16 h-16 rounded-xl border border-primary bg-primary/10"></span>
-                        <span class="w-16 h-16 rounded-xl border border-primary bg-primary/10"></span>
-                        <span class="w-16 h-16 rounded-xl border border-secondary bg-secondary/10"></span>
-                    </div>
-                    <div class="relative z-10">
-                        <div class="p-3 bg-surface-container-high rounded-lg text-secondary w-fit mb-6">
-                            <span aria-hidden="true" class="material-symbols-outlined text-3xl">deployed_code</span>
-                        </div>
-                        <h3 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold mb-4 group-hover:text-secondary transition-colors">KubeMan</h3>
-                        <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed max-w-lg mb-6">
-                            A multi-pane Kubernetes operations console bringing resources, shell commands, traffic, events, saved views, and workspace administration into one place.
-                        </p>
-                        <div class="flex flex-wrap gap-3 mb-8">
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Kubernetes</span>
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">React</span>
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Docker</span>
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">AWS CLI</span>
-                        </div>
-                        <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4 sm:gap-6">
-                            <a href="kube-man.html" class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-3 px-8 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">Read More</a>
-                            <a href="https://github.com/maimon33/kube-man" target="_blank" rel="noopener noreferrer" class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span></a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Scaler Feature Card -->
-                <div class="md:col-span-12 group relative overflow-hidden bg-surface-container-high rounded-xl border border-outline-variant/15 p-6 sm:p-8 md:p-10 min-h-[360px] flex flex-col md:flex-row md:items-end md:justify-between gap-10">
-                    <div class="absolute inset-0 bg-grid opacity-20 group-hover:opacity-35 transition-opacity duration-700" aria-hidden="true"></div>
-                    <div class="absolute top-8 right-8">
-                        <span class="px-3 py-1 bg-secondary/10 text-secondary text-[11px] rounded-full font-label uppercase tracking-widest flex items-center gap-2 backdrop-blur-md">
-                            <span class="w-2 h-2 rounded-full bg-secondary commit-pulse"></span> Control Plane Mock
-                        </span>
-                    </div>
-                    <div class="relative z-10 max-w-2xl">
-                        <div class="p-3 bg-surface-container-lowest rounded-lg text-secondary w-fit mb-6">
-                            <span aria-hidden="true" class="material-symbols-outlined text-3xl">bolt</span>
-                        </div>
-                        <h3 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold mb-4 group-hover:text-secondary transition-colors">Scaler</h3>
-                        <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed mb-6">
-                            A Kubernetes scaling control-plane mock for manual replica changes, second-level reconciliation, schedules, suggestions, operation timing, and timeout accounting.
-                        </p>
-                        <div class="flex flex-wrap gap-3">
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Kubernetes</span>
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">React</span>
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">EKS / IRSA</span>
-                            <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">kube-proxy</span>
-                        </div>
-                    </div>
-                    <div class="relative z-10 w-full md:w-[360px]">
-                        <div class="grid grid-cols-2 gap-3 mb-6" aria-hidden="true">
-                            <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/15 p-4"><span class="block text-[11px] uppercase tracking-widest text-outline mb-2">Active replicas</span><span class="font-headline text-2xl font-bold text-secondary">38</span></div>
-                            <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/15 p-4"><span class="block text-[11px] uppercase tracking-widest text-outline mb-2">Median scale</span><span class="font-headline text-2xl font-bold text-primary">1.9s</span></div>
-                            <div class="col-span-2 rounded-lg bg-surface-container-lowest border border-outline-variant/15 p-4 flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="text-xs text-on-surface-variant">events-worker</span><span class="ml-auto font-label text-xs text-secondary">18 → 24</span></div>
-                        </div>
-                        <div class="flex flex-col sm:flex-row md:flex-col lg:flex-row gap-4">
-                            <a href="scaler.html" class="w-full text-center font-headline text-sm font-bold tracking-widest uppercase py-3 px-7 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">Read More</a>
-                            <a href="https://github.com/maimon33/scaler" target="_blank" rel="noopener noreferrer" class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center justify-center gap-1">GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span></a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Architecture philosophy card -->
-                <div class="md:col-span-12 bg-surface-container-high rounded-xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-8 border border-outline-variant/15 relative overflow-hidden">
-                    <div class="absolute -bottom-6 -right-6 opacity-5 rotate-12 pointer-events-none">
-                        <span aria-hidden="true" class="material-symbols-outlined text-9xl">architecture</span>
-                    </div>
-                    <div class="relative z-10 max-w-3xl">
-                        <span aria-hidden="true" class="material-symbols-outlined text-tertiary text-4xl mb-6 block">architecture</span>
-                        <h3 class="font-headline text-2xl font-bold mb-4">Architecture First</h3>
-                        <p class="text-sm text-on-surface-variant leading-relaxed">
-                            My approach prioritizes system decoupling and observability. Infrastructure is not a support role — it's the framework upon which product quality resides.
-                        </p>
-                    </div>
-                    <div class="relative z-10 flex flex-wrap gap-3">
-                        <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Serverless</span>
-                        <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Automation</span>
-                        <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Observability</span>
-                        <span class="text-[11px] font-label text-primary-container uppercase tracking-widest border border-primary-container/20 px-3 py-1 rounded bg-primary-container/5">Security</span>
-                    </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+                    <article class="bg-surface-container-lowest rounded-xl border border-outline-variant/10 p-6 sm:p-8">
+                        <span aria-hidden="true" class="material-symbols-outlined text-3xl text-secondary mb-5 block">rocket_launch</span>
+                        <h3 class="font-headline text-xl font-bold mb-3">"Nobody really owns our infrastructure."</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">Deploys depend on one person, environments drift, and production knowledge lives in someone's head. I set up the platform, Infrastructure as Code and CI/CD standards, and the habits that keep it all working.</p>
+                    </article>
+                    <article class="bg-surface-container-lowest rounded-xl border border-outline-variant/10 p-6 sm:p-8">
+                        <span aria-hidden="true" class="material-symbols-outlined text-3xl text-tertiary mb-5 block">savings</span>
+                        <h3 class="font-headline text-xl font-bold mb-3">"Our cloud bill keeps growing."</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">I find where the money actually goes, right-size what's oversized, and make spending visible to the teams who create it, so savings don't creep back.</p>
+                    </article>
+                    <article class="bg-surface-container-lowest rounded-xl border border-outline-variant/10 p-6 sm:p-8">
+                        <span aria-hidden="true" class="material-symbols-outlined text-3xl text-primary mb-5 block">deployed_code</span>
+                        <h3 class="font-headline text-xl font-bold mb-3">"Should we be on Kubernetes?"</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">Sometimes the answer is a well-designed multi-environment Kubernetes platform. Sometimes it's something simpler, like Nomad. I help you choose, then build it.</p>
+                    </article>
+                    <article class="bg-surface-container-lowest rounded-xl border border-outline-variant/10 p-6 sm:p-8">
+                        <span aria-hidden="true" class="material-symbols-outlined text-3xl text-secondary mb-5 block">monitoring</span>
+                        <h3 class="font-headline text-xl font-bold mb-3">"We find out about problems from customers."</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">Logs, metrics and alerts your team actually trusts, with Grafana, Loki, Datadog or whatever fits, so incidents get noticed and understood quickly.</p>
+                    </article>
+                    <article class="bg-surface-container-lowest rounded-xl border border-outline-variant/10 p-6 sm:p-8">
+                        <span aria-hidden="true" class="material-symbols-outlined text-3xl text-tertiary mb-5 block">cloud_sync</span>
+                        <h3 class="font-headline text-xl font-bold mb-3">"We have to migrate, and the date is fixed."</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">On-premise to cloud, cloud to cloud, or VMs to containers. I've moved production to the cloud against a hard launch date, and I plan migrations so the business keeps running throughout.</p>
+                    </article>
+                    <article class="bg-surface-container-lowest rounded-xl border border-outline-variant/10 p-6 sm:p-8">
+                        <span aria-hidden="true" class="material-symbols-outlined text-3xl text-primary mb-5 block">security</span>
+                        <h3 class="font-headline text-xl font-bold mb-3">"Customers are asking about security."</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">I work with your security lead to harden the platform: access, secrets, network boundaries and audit trails, built into the infrastructure rather than added on top.</p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Tools Built to Help Anyone -->
-        <section class="py-20 sm:py-24 md:py-32 px-5 sm:px-8 max-w-7xl mx-auto w-full border-t border-outline-variant/10" id="tools">
-            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-4 mb-12 sm:mb-16">
-                <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter">Tools built to help anyone</h2>
-                <span class="hidden md:flex font-label text-xs tracking-widest text-outline uppercase items-center gap-2">
-                    <span aria-hidden="true" class="material-symbols-outlined text-xs">construction</span>
-                    Open Source
-                </span>
+        <!-- Engagements -->
+        <section class="py-20 sm:py-24 md:py-28 px-5 sm:px-8 max-w-7xl mx-auto w-full" id="engagements">
+            <div class="max-w-3xl mb-12 sm:mb-16">
+                <p class="font-label text-xs tracking-[0.2em] uppercase text-secondary mb-4">How we work together</p>
+                <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter mb-6">Three ways to start.</h2>
+                <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed">
+                    You always work with me directly: no account managers and no juniors swapped in halfway. Every engagement starts with a conversation about what you actually need.
+                </p>
             </div>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Always-Clock -->
-                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
-                    <div>
-                        <div class="mb-6 flex justify-between items-start">
-                            <div class="p-3 bg-surface-container-high rounded-lg text-secondary">
-                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">schedule</span>
-                            </div>
-                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
-                        </div>
-                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-secondary transition-colors">Always-Clock</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
-                            A simple clock that hovers over everything, ensuring it's always visible regardless of your workflow.
-                        </p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Rust</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">CLI</span>
-                        </div>
-                    </div>
-                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-                        <a href="always-clock.html"
-                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
-                            Read More
-                        </a>
-                        <a href="https://github.com/maimon33/always-clock" target="_blank" rel="noopener noreferrer"
-                            class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">
-                            GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
-                        </a>
-                    </div>
+            <div class="grid lg:grid-cols-3 gap-6">
+                <article class="bg-surface-container-low rounded-xl border border-outline-variant/15 p-6 sm:p-8 flex flex-col">
+                    <span aria-hidden="true" class="material-symbols-outlined text-3xl text-secondary mb-6">fact_check</span>
+                    <p class="font-label text-[11px] tracking-[0.2em] uppercase text-outline mb-2">Short, fixed scope</p>
+                    <h3 class="font-headline text-2xl font-bold mb-4">Infrastructure review</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">An independent look at your cloud, platform, delivery pipeline, costs and risks. You get a written report with a prioritized plan, and I walk your team through it.</p>
+                    <p class="text-sm text-on-surface leading-relaxed mt-auto pt-6 border-t border-outline-variant/15">A good first step, and a low-commitment way to see how I think.</p>
+                </article>
+                <article class="relative bg-surface-container-high rounded-xl border border-primary/30 p-6 sm:p-8 flex flex-col">
+                    <span class="absolute top-6 right-6 px-3 py-1 bg-primary/10 text-primary text-[11px] rounded-full font-label uppercase tracking-widest">Most common</span>
+                    <span aria-hidden="true" class="material-symbols-outlined text-3xl text-primary mb-6">handshake</span>
+                    <p class="font-label text-[11px] tracking-[0.2em] uppercase text-outline mb-2">Ongoing, monthly</p>
+                    <h3 class="font-headline text-2xl font-bold mb-4">Fractional head of infrastructure</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">Senior infrastructure leadership without a full-time hire. I join your team for a fixed part of each month: architecture decisions, hands-on work, reviews, and a second opinion for your CTO whenever it's needed.</p>
+                    <p class="text-sm text-on-surface leading-relaxed mt-auto pt-6 border-t border-outline-variant/15">Over time I build real context on your systems and your team, which makes the advice better every month.</p>
+                </article>
+                <article class="bg-surface-container-low rounded-xl border border-outline-variant/15 p-6 sm:p-8 flex flex-col">
+                    <span aria-hidden="true" class="material-symbols-outlined text-3xl text-tertiary mb-6">construction</span>
+                    <p class="font-label text-[11px] tracking-[0.2em] uppercase text-outline mb-2">Defined project</p>
+                    <h3 class="font-headline text-2xl font-bold mb-4">Hands-on project</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">A specific piece of work with a clear goal: a migration, a new Kubernetes or Nomad platform, an observability rollout, or a cost-reduction effort.</p>
+                    <p class="text-sm text-on-surface leading-relaxed mt-auto pt-6 border-t border-outline-variant/15">Scoped up front and delivered by me, with documentation your team can own afterwards.</p>
+                </article>
+            </div>
+            <div class="mt-6 grid md:grid-cols-2 gap-6">
+                <div class="rounded-xl border border-outline-variant/15 p-6 sm:p-8">
+                    <h3 class="font-label text-xs tracking-[0.2em] uppercase text-secondary mb-5">What you can expect</h3>
+                    <ul class="space-y-3 text-sm text-on-surface-variant leading-relaxed">
+                        <li class="flex gap-3"><span aria-hidden="true" class="material-symbols-outlined text-base text-secondary">check</span>Direct access to me and clear communication about trade-offs</li>
+                        <li class="flex gap-3"><span aria-hidden="true" class="material-symbols-outlined text-base text-secondary">check</span>Decisions explained and written down, not just implemented</li>
+                        <li class="flex gap-3"><span aria-hidden="true" class="material-symbols-outlined text-base text-secondary">check</span>Everything as code, in your repositories and your cloud accounts</li>
+                        <li class="flex gap-3"><span aria-hidden="true" class="material-symbols-outlined text-base text-secondary">check</span>AI tools used where they help me move faster, never as a substitute for judgment</li>
+                    </ul>
                 </div>
-                <!-- Chrome Extensions -->
-                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
-                    <div>
-                        <div class="mb-6 flex justify-between items-start">
-                            <div class="p-3 bg-surface-container-high rounded-lg text-primary">
-                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">extension</span>
-                            </div>
-                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
-                        </div>
-                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-primary transition-colors">Chrome Extensions</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
-                            A collection of browser extensions with automated build &amp; release pipelines.
-                        </p>
-                        <!-- Extension sub-items -->
-                        <div class="space-y-2 mb-6">
-                            <div class="flex items-start gap-2 text-xs text-on-surface-variant">
-                                <span aria-hidden="true" class="material-symbols-outlined text-secondary text-sm">shield_person</span>
-                                <span><span class="font-semibold text-on-surface">Profile Guardian</span> — blocks notification spam &amp; permission requests</span>
-                            </div>
-                            <div class="flex items-start gap-2 text-xs text-on-surface-variant">
-                                <span aria-hidden="true" class="material-symbols-outlined text-primary text-sm">lock</span>
-                                <span><span class="font-semibold text-on-surface">Trufo</span> — create &amp; share encrypted secrets from the browser</span>
-                            </div>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">JS/TS</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Manifest V3</span>
-                        </div>
-                    </div>
-                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-                        <a href="chrome-extensions.html"
-                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
-                            Read More
-                        </a>
-                        <a href="https://github.com/maimon33/chrome-extensions" target="_blank" rel="noopener noreferrer"
-                            class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">
-                            GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
-                        </a>
-                    </div>
-                </div>
-                <!-- Notes -->
-                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
-                    <div>
-                        <div class="mb-6 flex justify-between items-start">
-                            <div class="p-3 bg-surface-container-high rounded-lg text-primary">
-                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">edit_note</span>
-                            </div>
-                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
-                        </div>
-                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-primary transition-colors">Notes</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
-                            A public notebook for technical notes, working ideas, and concise references collected across projects.
-                        </p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Writing</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Knowledge Base</span>
-                        </div>
-                    </div>
-                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-                        <a href="https://notes.maimons.dev/" target="_blank" rel="noopener noreferrer"
-                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
-                            Open Page
-                        </a>
-                    </div>
-                </div>
-                <!-- Settings Manager -->
-                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-tertiary/40 transition-colors flex flex-col justify-between min-h-[320px]">
-                    <div>
-                        <div class="mb-6 flex justify-between items-start">
-                            <div class="p-3 bg-surface-container-high rounded-lg text-tertiary"><span aria-hidden="true" class="material-symbols-outlined text-3xl">settings_backup_restore</span></div>
-                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-tertiary transition-colors">open_in_new</span>
-                        </div>
-                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-tertiary transition-colors">Settings</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">Repeatable workstation shell settings with opt-in encrypted backups, scheduling, audit logs, and a localhost-only dashboard.</p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Bash</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">GPG AES-256</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Local First</span>
-                        </div>
-                    </div>
-                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-                        <a href="settings.html" class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">Read More</a>
-                        <a href="https://github.com/maimon33/settings" target="_blank" rel="noopener noreferrer" class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span></a>
-                    </div>
+                <div class="rounded-xl border border-outline-variant/15 p-6 sm:p-8">
+                    <h3 class="font-label text-xs tracking-[0.2em] uppercase text-tertiary mb-5">What I don't do</h3>
+                    <ul class="space-y-3 text-sm text-on-surface-variant leading-relaxed">
+                        <li class="flex gap-3"><span aria-hidden="true" class="material-symbols-outlined text-base text-tertiary">block</span>24/7 on-call for client systems. I'll make sure your team can handle it.</li>
+                        <li class="flex gap-3"><span aria-hidden="true" class="material-symbols-outlined text-base text-tertiary">block</span>Recommend tools because a vendor pays for it</li>
+                        <li class="flex gap-3"><span aria-hidden="true" class="material-symbols-outlined text-base text-tertiary">block</span>Build complexity you don't need yet</li>
+                    </ul>
                 </div>
             </div>
         </section>
-        <!-- Off the Clock -->
-        <section class="py-20 sm:py-24 md:py-32 px-5 sm:px-8 max-w-7xl mx-auto w-full border-t border-outline-variant/10" id="off-the-clock">
-            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-4 mb-12 sm:mb-16">
-                <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter">Off the clock</h2>
-                <span class="hidden md:flex font-label text-xs tracking-widest text-outline uppercase items-center gap-2">
-                    <span aria-hidden="true" class="material-symbols-outlined text-xs">celebration</span>
-                    Just for fun
-                </span>
+
+        <!-- Experience -->
+        <section class="bg-surface-container-low py-20 sm:py-24 md:py-28 px-5 sm:px-8 w-full" id="experience">
+            <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 lg:gap-16">
+                <div class="lg:col-span-4">
+                    <p class="font-label text-xs tracking-[0.2em] uppercase text-secondary mb-4">Experience</p>
+                    <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter mb-6">Where I've done this before.</h2>
+                    <p class="text-on-surface-variant text-base leading-relaxed mb-10">
+                        From telecom networks and Linux at scale to Kubernetes platforms and fintech, in companies of very different sizes.
+                    </p>
+                    <figure class="rounded-xl bg-surface-container-lowest border border-outline-variant/15 p-6">
+                        <span aria-hidden="true" class="material-symbols-outlined text-3xl text-primary mb-3 block">format_quote</span>
+                        <blockquote class="text-on-surface leading-relaxed mb-4">
+                            "He has a knack for balancing effectiveness, cost and other resources to find the RIGHT solution… then, he gets right to work and delivers results."
+                        </blockquote>
+                        <figcaption class="font-label text-[11px] tracking-[0.16em] uppercase text-outline">Elizabeth Noble · Former colleague, on LinkedIn</figcaption>
+                    </figure>
+                </div>
+                <ol class="lg:col-span-8 relative border-l border-outline-variant/30 space-y-10 pl-6 sm:pl-10">
+                    <li class="relative">
+                        <span class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-3 h-3 rounded-full bg-secondary ring-4 ring-surface-container-low" aria-hidden="true"></span>
+                        <p class="font-label text-xs tracking-[0.16em] uppercase text-outline mb-1">2023 – Present · Consulting client</p>
+                        <h3 class="font-headline text-2xl font-bold mb-2">XPOZ <span class="text-on-surface-variant font-medium text-lg">· Platform consultant</span></h3>
+                        <p class="text-on-surface-variant leading-relaxed">Designed the company's Nomad-based infrastructure, set up Grafana and Loki observability, and advise on architecture and automation on an ongoing basis.</p>
+                    </li>
+                    <li class="relative">
+                        <span class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-3 h-3 rounded-full bg-primary ring-4 ring-surface-container-low" aria-hidden="true"></span>
+                        <p class="font-label text-xs tracking-[0.16em] uppercase text-outline mb-1">2021 – Present · Fintech</p>
+                        <h3 class="font-headline text-2xl font-bold mb-2">PayEm <span class="text-on-surface-variant font-medium text-lg">· DevOps Lead</span></h3>
+                        <p class="text-on-surface-variant leading-relaxed">Built the DevOps organization from the ground up. Architected multi-environment Kubernetes platforms, set Infrastructure as Code and CI/CD standards across engineering, led FinOps and cloud cost optimization, built internal tooling, and worked with the CISO to strengthen platform security.</p>
+                    </li>
+                    <li class="relative">
+                        <span class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-3 h-3 rounded-full bg-outline ring-4 ring-surface-container-low" aria-hidden="true"></span>
+                        <p class="font-label text-xs tracking-[0.16em] uppercase text-outline mb-1">2020 – 2021 · Cybersecurity</p>
+                        <h3 class="font-headline text-2xl font-bold mb-2">Imperva <span class="text-on-surface-variant font-medium text-lg">· DevOps Engineer</span></h3>
+                        <p class="text-on-surface-variant leading-relaxed">Designed large-scale data ingestion infrastructure on EKS, maintained enterprise CI/CD platforms, and supported mission-critical production systems.</p>
+                    </li>
+                    <li class="relative">
+                        <span class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-3 h-3 rounded-full bg-outline ring-4 ring-surface-container-low" aria-hidden="true"></span>
+                        <p class="font-label text-xs tracking-[0.16em] uppercase text-outline mb-1">2018 – 2020</p>
+                        <h3 class="font-headline text-2xl font-bold mb-2">FDNA <span class="text-on-surface-variant font-medium text-lg">· Lead DevOps Engineer</span></h3>
+                        <p class="text-on-surface-variant leading-relaxed">Infrastructure lead for the R&amp;D organization. Designed the cloud architecture across AWS and GCP, brought Terraform and Kubernetes into engineering workflows, modernized CI/CD and deployment automation, and improved monitoring, reliability and cloud efficiency.</p>
+                    </li>
+                    <li class="relative">
+                        <span class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-3 h-3 rounded-full bg-outline ring-4 ring-surface-container-low" aria-hidden="true"></span>
+                        <p class="font-label text-xs tracking-[0.16em] uppercase text-outline mb-1">2012 – 2018</p>
+                        <h3 class="font-headline text-2xl font-bold mb-4">Earlier career</h3>
+                        <ul class="space-y-3 text-on-surface-variant leading-relaxed">
+                            <li><span class="text-on-surface font-semibold">GENBAND (fring)</span>: moved a telecom OTT service for 1.6M Bouygues Telecom subscribers from on-premise to AWS against a fixed launch date, plus ELK and deployment automation.</li>
+                            <li><span class="text-on-surface font-semibold">Cloudify</span>: automation, monitoring and AWS cost optimization.</li>
+                            <li><span class="text-on-surface font-semibold">Outbrain</span>: enterprise Linux infrastructure and virtualization.</li>
+                            <li><span class="text-on-surface font-semibold">012</span>: advanced networking, VPN, firewalls and VoIP.</li>
+                        </ul>
+                    </li>
+                </ol>
             </div>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Cookbook -->
-                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
-                    <div>
-                        <div class="mb-6 flex justify-between items-start">
-                            <div class="p-3 bg-surface-container-high rounded-lg text-tertiary">
-                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">restaurant_menu</span>
-                            </div>
-                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
-                        </div>
-                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-tertiary transition-colors">Cookbook</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
-                            A Hebrew-first recipe app that installs on your phone: instant search, cook mode with timers, a screen that stays awake, and AI help for importing and translating recipes.
-                        </p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">PWA</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Node</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Claude AI</span>
-                        </div>
-                    </div>
-                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-                        <a href="https://cookbook.maimons.dev/" target="_blank" rel="noopener noreferrer"
-                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
-                            Open Page
-                        </a>
-                        <a href="https://github.com/maimon33/cookbook" target="_blank" rel="noopener noreferrer"
-                            class="font-label text-sm tracking-widest text-outline hover:text-primary transition-colors flex items-center gap-1">
-                            GitHub <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
-                        </a>
-                    </div>
+        </section>
+
+        <!-- Built in the open -->
+        <section class="py-20 sm:py-24 md:py-28 px-5 sm:px-8 max-w-7xl mx-auto w-full" id="projects">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 sm:mb-16">
+                <div class="max-w-3xl">
+                    <p class="font-label text-xs tracking-[0.2em] uppercase text-secondary mb-4">Engineering in practice</p>
+                    <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter mb-6">I still build.</h2>
+                    <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed">
+                        Good advice comes from staying hands-on. These are tools I designed, built and run myself, with the same standards I bring to client work.
+                    </p>
                 </div>
-                <!-- Games -->
-                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
-                    <div>
-                        <div class="mb-6 flex justify-between items-start">
-                            <div class="p-3 bg-surface-container-high rounded-lg text-secondary">
-                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">sports_esports</span>
-                            </div>
-                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
-                        </div>
-                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-secondary transition-colors">Games</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
-                            A small arcade of browser games and playful experiments built around fast feedback and simple mechanics.
-                        </p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Games</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Browser</span>
-                        </div>
-                    </div>
-                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-                        <a href="https://games.maimons.dev/" target="_blank" rel="noopener noreferrer"
-                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
-                            Open Page
-                        </a>
-                    </div>
+                <a href="projects.html" class="font-label text-sm tracking-widest uppercase text-outline hover:text-primary transition-colors flex items-center gap-2 shrink-0">
+                    All projects <span aria-hidden="true" class="material-symbols-outlined text-base">arrow_forward</span>
+                </a>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <a href="uptime.html" class="group bg-surface-container-lowest rounded-xl border border-outline-variant/15 hover:border-primary/40 transition-colors p-6 sm:p-8 flex flex-col">
+                    <span aria-hidden="true" class="material-symbols-outlined text-3xl text-secondary mb-6">monitoring</span>
+                    <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-primary transition-colors">Uptime</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">Uptime monitoring that runs entirely in your own AWS account: regional Lambda checks, a public status page and a private admin UI. No third-party SaaS seeing your endpoints.</p>
+                    <span class="mt-auto font-label text-[11px] tracking-widest uppercase text-outline">Serverless · Multi-region · Open source</span>
+                </a>
+                <a href="trufo.html" class="group bg-surface-container-lowest rounded-xl border border-outline-variant/15 hover:border-primary/40 transition-colors p-6 sm:p-8 flex flex-col">
+                    <span aria-hidden="true" class="material-symbols-outlined text-3xl text-primary mb-6">shield_with_heart</span>
+                    <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-primary transition-colors">Trufo</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">A safer way to share passwords and secrets than pasting them into chat: one-time links that expire. A live product on a small serverless AWS footprint, with browser extensions.</p>
+                    <span class="mt-auto font-label text-[11px] tracking-widest uppercase text-outline">Security · Live at trufo.maimons.dev</span>
+                </a>
+                <a href="kube-man.html" class="group bg-surface-container-lowest rounded-xl border border-outline-variant/15 hover:border-primary/40 transition-colors p-6 sm:p-8 flex flex-col">
+                    <span aria-hidden="true" class="material-symbols-outlined text-3xl text-tertiary mb-6">deployed_code</span>
+                    <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-primary transition-colors">KubeMan</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-6">One console for day-to-day Kubernetes operations: resources, shell commands, traffic, events and saved views in a single place instead of ten terminal tabs.</p>
+                    <span class="mt-auto font-label text-[11px] tracking-widest uppercase text-outline">Kubernetes · Operations · Open source</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="bg-surface-container-low py-20 sm:py-24 md:py-28 px-5 sm:px-8 w-full" id="about">
+            <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-4">
+                    <p class="font-label text-xs tracking-[0.2em] uppercase text-secondary mb-4">About</p>
+                    <h2 class="font-headline text-3xl sm:text-4xl md:text-5xl font-bold tracking-tighter">I'm an Ops guy.</h2>
                 </div>
-                <!-- Piano -->
-                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
-                    <div>
-                        <div class="mb-6 flex justify-between items-start">
-                            <div class="p-3 bg-surface-container-high rounded-lg text-tertiary">
-                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">piano</span>
-                            </div>
-                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
-                        </div>
-                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-tertiary transition-colors">Piano</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
-                            A focused music workspace for piano practice, exploration, and lightweight interactive playing in the browser.
-                        </p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Music</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Interactive</span>
-                        </div>
-                    </div>
-                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-                        <a href="https://piano.maimons.dev/" target="_blank" rel="noopener noreferrer"
-                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
-                            Open Page
-                        </a>
-                    </div>
-                </div>
-                <!-- do -->
-                <div class="group bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-outline-variant/10 hover:border-primary/40 transition-colors flex flex-col justify-between min-h-[320px]">
-                    <div>
-                        <div class="mb-6 flex justify-between items-start">
-                            <div class="p-3 bg-surface-container-high rounded-lg text-secondary">
-                                <span aria-hidden="true" class="material-symbols-outlined text-3xl">explore</span>
-                            </div>
-                            <span aria-hidden="true" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">open_in_new</span>
-                        </div>
-                        <h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-secondary transition-colors">do.</h3>
-                        <p class="text-on-surface-variant text-sm leading-relaxed mb-6">
-                            "What should we do?" A Hebrew/English phone app that suggests events, places, food and movies that fit your free time, company, budget, the weather and the calendar.
-                        </p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">PWA</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Node</span>
-                            <span class="text-[11px] bg-surface-container px-2 py-0.5 rounded text-outline uppercase border border-outline-variant/10">Claude AI</span>
-                        </div>
-                    </div>
-                    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
-                        <a href="https://do.maimons.dev/" target="_blank" rel="noopener noreferrer"
-                            class="w-full sm:w-auto text-center font-headline text-sm font-bold tracking-widest uppercase py-2 px-6 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
-                            Open Page
-                        </a>
-                    </div>
+                <div class="lg:col-span-8 space-y-5 text-on-surface-variant text-base sm:text-lg leading-relaxed max-w-3xl">
+                    <p>I started as a network administrator in the IDF, moved on to networking and VoIP, then to Linux infrastructure at scale, and have worked in the cloud since my first AWS migration in 2013. Most of it I taught myself, by building things and fixing them when they broke.</p>
+                    <p>What I care about most is infrastructure a team can understand and live with: simple where it can be, documented, observable, and not dependent on any one person. That includes me.</p>
+                    <p>I'm based in Yavne, Israel, and work in Hebrew and English. Outside client work I keep building: open-source tools, and a small <a href="lab.html" class="text-primary hover:underline underline-offset-4">lab</a> of apps like a recipe book, a piano trainer and a few games.</p>
                 </div>
             </div>
         </section>
-        <!-- CTA / Connect -->
-        <section class="mt-auto py-20 sm:py-24 px-5 sm:px-8" id="contact">
-            <div class="max-w-7xl mx-auto flex flex-col">
-                <div class="grid grid-cols-1 gap-12 sm:gap-16 text-left w-full mb-12 sm:mb-16">
-                    <!-- Bio Section -->
-                    <div class="space-y-6 max-w-2xl">
-                        <h2 class="font-headline text-2xl font-bold tracking-tight text-primary uppercase">Bio</h2>
-                        <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed">
-                            DevOps Engineer with a focus on building resilient, automated infrastructure. Passionate
-                            about open-source and bridging the gap between development and operations.
-                        </p>
+
+        <!-- Contact -->
+        <section class="py-20 sm:py-24 md:py-32 px-5 sm:px-8 w-full" id="contact">
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="font-label text-xs tracking-[0.2em] uppercase text-secondary mb-4">Let's talk</p>
+                <h2 class="font-headline text-4xl sm:text-5xl md:text-6xl font-bold tracking-tighter mb-6">Tell me what's going on.</h2>
+                <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed max-w-2xl mx-auto mb-10">
+                    A short call is usually enough to see whether I can help. If I'm not the right fit, I'll tell you, and point you to someone who is if I can.
+                </p>
+                <a href="mailto:assi@maimons.dev?subject=Intro%20call"
+                    class="inline-block font-headline text-sm font-bold tracking-widest uppercase py-4 px-10 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02]">
+                    Book an intro call
+                </a>
+                <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-10 font-label text-sm tracking-[0.16em] text-outline">
+                    <a class="flex items-center gap-2 hover:text-primary transition-colors" href="mailto:assi@maimons.dev">
+                        <span aria-hidden="true" class="material-symbols-outlined text-base">mail</span>assi@maimons.dev
+                    </a>
+                    <a class="flex items-center gap-2 hover:text-primary transition-colors" href="tel:+972509115551">
+                        <span aria-hidden="true" class="material-symbols-outlined text-base">call</span>+972 50 911 5551
+                    </a>
+                    <a class="flex items-center gap-2 hover:text-primary transition-colors" href="https://www.linkedin.com/in/assi-maimon-00685122/" target="_blank" rel="noopener noreferrer">
+                        LinkedIn<span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                </div>
+                        <!-- Contact form: endpoint is the contact-form-maimons-dev Lambda (lambdas repo), site key is hCaptcha (public by design) -->
+            <div class="max-w-2xl mx-auto mt-16 text-left">
+                <div class="flex items-center gap-4 mb-8" aria-hidden="true">
+                    <span class="h-px flex-1 bg-outline-variant/30"></span>
+                    <span class="font-label text-[11px] tracking-[0.2em] uppercase text-outline">or send a message</span>
+                    <span class="h-px flex-1 bg-outline-variant/30"></span>
+                </div>
+                <form id="contact-form" class="bg-surface-container-low rounded-xl border border-outline-variant/15 p-6 sm:p-8 space-y-5" novalidate
+                    data-endpoint="https://eq54xurrhg.execute-api.eu-central-1.amazonaws.com/contact" data-sitekey="624e5b00-868e-418c-8c60-a2e2dd522c48">
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <label class="block">
+                            <span class="font-label text-[11px] tracking-[0.16em] uppercase text-outline">Name</span>
+                            <input name="name" required maxlength="100" autocomplete="name"
+                                class="mt-2 w-full rounded-lg bg-surface-container-lowest border border-outline-variant/30 px-4 py-3 text-on-surface focus:outline-none focus:border-primary" />
+                        </label>
+                        <label class="block">
+                            <span class="font-label text-[11px] tracking-[0.16em] uppercase text-outline">Email</span>
+                            <input name="email" type="email" required maxlength="254" autocomplete="email"
+                                class="mt-2 w-full rounded-lg bg-surface-container-lowest border border-outline-variant/30 px-4 py-3 text-on-surface focus:outline-none focus:border-primary" />
+                        </label>
                     </div>
-                    <!-- Experience Section -->
-                </div>
-                <div class="flex flex-col sm:flex-row sm:flex-wrap gap-6 sm:gap-12 pt-8 border-t border-outline-variant/20 w-full">
-                    <a class="font-label text-sm tracking-[0.2em] text-on-surface hover:text-primary transition-colors flex items-center gap-2"
-                        href="https://github.com/maimon33" target="_blank" rel="noopener noreferrer">
-                        GITHUB
-                        <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
-                    </a>
-                    <a class="font-label text-sm tracking-[0.2em] text-on-surface hover:text-primary transition-colors flex items-center gap-2"
-                        href="https://www.linkedin.com/in/assi-maimon-00685122/" target="_blank" rel="noopener noreferrer">
-                        LINKEDIN
-                        <span aria-hidden="true" class="material-symbols-outlined text-xs">arrow_outward</span>
-                    </a>
-                </div>
+                    <label class="block">
+                        <span class="font-label text-[11px] tracking-[0.16em] uppercase text-outline">Company <span class="normal-case tracking-normal">(optional)</span></span>
+                        <input name="company" maxlength="200" autocomplete="organization"
+                            class="mt-2 w-full rounded-lg bg-surface-container-lowest border border-outline-variant/30 px-4 py-3 text-on-surface focus:outline-none focus:border-primary" />
+                    </label>
+                    <label class="block">
+                        <span class="font-label text-[11px] tracking-[0.16em] uppercase text-outline">What's going on?</span>
+                        <textarea name="message" required maxlength="5000" rows="5"
+                            placeholder="A few lines about your team, your stack and what you'd like help with"
+                            class="mt-2 w-full rounded-lg bg-surface-container-lowest border border-outline-variant/30 px-4 py-3 text-on-surface placeholder:text-outline/60 focus:outline-none focus:border-primary"></textarea>
+                    </label>
+                    <!-- Honeypot: hidden from people; bots that fill it are silently dropped -->
+                    <div aria-hidden="true" class="absolute -left-[10000px] w-px h-px overflow-hidden">
+                        <label>Website <input name="website" tabindex="-1" autocomplete="off" /></label>
+                    </div>
+                    <div id="contact-captcha"></div>
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                        <button type="submit"
+                            class="shrink-0 whitespace-nowrap font-headline text-sm font-bold tracking-widest uppercase py-3.5 px-8 bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed rounded-lg transition-transform motion-safe:hover:scale-[1.02] disabled:opacity-60">
+                            Send message
+                        </button>
+                        <p id="contact-status" class="text-sm text-on-surface-variant" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </div>
+            <script>
+                (() => {
+                    const form = document.getElementById('contact-form');
+                    const status = document.getElementById('contact-status');
+                    const button = form.querySelector('button[type="submit"]');
+                    const { endpoint, sitekey } = form.dataset;
+                    const fallback = 'Please email assi@maimons.dev directly.';
+
+                    if (sitekey) {
+                        const widget = document.createElement('div');
+                        widget.className = 'h-captcha';
+                        widget.dataset.sitekey = sitekey;
+                        widget.dataset.theme = 'dark';
+                        document.getElementById('contact-captcha').append(widget);
+                        const script = document.createElement('script');
+                        script.src = 'https://js.hcaptcha.com/1/api.js';
+                        script.async = true;
+                        document.head.append(script);
+                    }
+
+                    form.addEventListener('submit', async (event) => {
+                        event.preventDefault();
+                        if (!form.reportValidity()) return;
+                        if (!endpoint) {
+                            status.textContent = 'The form is not connected yet. ' + fallback;
+                            return;
+                        }
+                        const data = new FormData(form);
+                        const captchaToken = data.get('h-captcha-response');
+                        if (sitekey && !captchaToken) {
+                            status.textContent = 'Please complete the captcha.';
+                            return;
+                        }
+                        const payload = {
+                            name: data.get('name'),
+                            email: data.get('email'),
+                            message: data.get('message'),
+                            website: data.get('website'),
+                            captchaToken: captchaToken || undefined,
+                        };
+                        const company = String(data.get('company') || '').trim();
+                        if (company) payload.extra = { company };
+
+                        button.disabled = true;
+                        status.textContent = 'Sending…';
+                        try {
+                            const response = await fetch(endpoint, {
+                                method: 'POST',
+                                headers: { 'Content-Type': 'application/json' },
+                                body: JSON.stringify(payload),
+                            });
+                            const result = await response.json().catch(() => ({}));
+                            if (response.ok && result.success) {
+                                form.reset();
+                                status.textContent = result.message || "Thanks! I'll get back to you soon.";
+                            } else {
+                                status.textContent = (result.error || 'Something went wrong.') + ' ' + fallback;
+                            }
+                        } catch {
+                            status.textContent = 'Could not reach the server. ' + fallback;
+                        } finally {
+                            button.disabled = false;
+                            window.hcaptcha?.reset();
+                        }
+                    });
+                })();
+            </script>
             </div>
         </section>
     </main>
-        <!-- Footer from Shared Components -->
-        <footer class="bg-[#131313] dark:bg-[#131313] border-t border-[#E5E2E1]/15 w-full">
-            <div
-                class="flex flex-col md:flex-row justify-between items-center w-full px-5 sm:px-8 py-10 sm:py-12 max-w-7xl mx-auto gap-4 sm:gap-6 text-center md:text-left">
-                <div class="text-[#E5E2E1] font-bold font-headline text-sm tracking-tight">
-                    © 2026 Assi Maimon
-                </div>
-                <div class="flex flex-wrap justify-center gap-6 sm:gap-8">
-                    <a class="font-headline text-sm tracking-tight text-[#E5E2E1]/60 hover:text-[#ADC6FF] transition-colors duration-300"
-                        href="https://github.com/maimon33" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a class="font-headline text-sm tracking-tight text-[#E5E2E1]/60 hover:text-[#ADC6FF] transition-colors duration-300"
-                        href="https://www.linkedin.com/in/assi-maimon-00685122/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                </div>
+    <!-- FOOTER -->
+    <footer class="border-t border-outline-variant/15 w-full">
+        <div class="flex flex-col md:flex-row justify-between items-center w-full px-5 sm:px-8 py-10 max-w-7xl mx-auto gap-4 sm:gap-6 text-center md:text-left">
+            <div class="font-headline text-sm tracking-tight">
+                <span class="font-bold">© 2026 Assi Maimon</span>
+                <span class="text-outline"> · Independent infrastructure &amp; DevOps consulting</span>
             </div>
-        </footer>
+            <div class="flex flex-wrap justify-center gap-6 sm:gap-8 font-headline text-sm tracking-tight text-on-surface/60">
+                <a class="hover:text-primary transition-colors" href="projects.html">Projects</a>
+                <a class="hover:text-primary transition-colors" href="lab.html">Lab</a>
+                <a class="hover:text-primary transition-colors" href="https://github.com/maimon33" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="hover:text-primary transition-colors" href="https://www.linkedin.com/in/assi-maimon-00685122/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+    <!-- /FOOTER -->
 </body>
 
 </html>

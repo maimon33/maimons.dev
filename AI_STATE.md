@@ -5,12 +5,17 @@
 - Static multi-page HTML styled with Tailwind CSS v3 (CLI build), deployed to S3 (`www.maimons.dev`) via GitHub Actions.
 
 ## Key files
-- `index.html` — home page. Sections: projects (`#architecture`), Tools (`#tools`), Off the clock (`#off-the-clock`: hobby apps — Cookbook, Games, Piano, do — whose cards open the live site, no detail page).
+- `index.html` — business home page (promoted from /demo on 2026-12-21). Sections: hero (`#top`), problems (`#help`), engagements (`#engagements`), experience timeline + testimonial (`#experience`), 3 featured projects (`#projects`), about (`#about`), contact + form (`#contact`). Nav/footer sit between `<!-- NAV -->`/`<!-- FOOTER -->` markers and are repeated in projects.html and lab.html.
+- `projects.html` — infrastructure projects + open-source tools. Project detail pages link back here ("← Projects").
+- `lab.html` — hobby apps (Cookbook, Games, Piano, do); cards open the live sites.
+- `archive.html` — the previous portfolio home page, kept reachable but unlinked and `noindex`.
+- `demo/index.html` — redirect to `/` for old preview links.
 - `*.html` (others) — project detail pages, self-contained.
+- Contact form (`#contact-form` in index.html): posts to the `contact-form-maimons-dev` Lambda (lambdas repo, `contact-form/`) via `data-endpoint`; hCaptcha site key in `data-sitekey`. Both are public values; the captcha secret is in SSM.
 - `src/input.css` — Tailwind entry + shared CSS: default color/radius variables, `color-scheme`, cross-document view transitions.
 - `tailwind.config.js` — maps every color token to `rgb(var(--c-<name>) / <alpha-value>)` and radii to `var(--r*)`.
 - `styles.css` — **generated** by `npx -y tailwindcss@3.4.17 -i src/input.css -o styles.css --minify`. Committed for local preview; CI rebuilds it before deploying.
-- `.github/workflows/deploy.yml` — builds CSS, then `aws s3 sync` (excludes `src/`, `*.md`, config, `scaler/`).
+- `.github/workflows/deploy.yml` — builds CSS, `aws s3 sync` (excludes `src/`, `*.md`, config, `scaler/`), then purges the Cloudflare cache (push to main only; secrets `CLOUDFLARE_ZONE_ID`, `CLOUDFLARE_API_TOKEN`).
 
 ## Conventions
 - Rebuild `styles.css` after adding Tailwind classes to any HTML, or local preview will lack them.
@@ -40,3 +45,6 @@
 - New landing page lives in `demo/` (index, projects, lab) and is served at https://www.maimons.dev/demo/ once merged; root pages are unchanged. Demo pages use `../` for styles, images and project detail pages, and carry `noindex`.
 - `tailwind.config.js` content now includes `./demo/*.html`.
 - Demo contact form posts to the reusable Lambda in the `lambdas` repo (`contact-form/`). Turn it on by setting `data-endpoint` (Terraform output `endpoint_url`) and `data-sitekey` (hCaptcha) on `#contact-form`; until then it tells visitors to email.
+### 2026-12-21 — Business home page promoted
+- demo/index.html, projects.html, lab.html moved to the root (paths and noindex removed). Old home page moved to archive.html (noindex, no links to it). /demo/ now redirects to /.
+- Tailwind content back to `./*.html` only.

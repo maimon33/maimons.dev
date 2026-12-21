@@ -12,7 +12,7 @@ const colorNames = [
 
 /** Colors and radii are CSS variables (defaults in src/input.css) so project pages can re-theme via :root. */
 module.exports = {
-    content: ["./*.html", "./demo/*.html"],
+    content: ["./*.html"],
     darkMode: "class",
     theme: {
         extend: {
