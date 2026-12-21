@@ -59,6 +59,19 @@
     color-scheme: dark;
 }
 
+/* Never let anything widen the page sideways (iOS Safari lets you pan into overflow).
+   overflow-x: clip, unlike hidden, keeps position: sticky working. */
+html,
+body {
+    overflow-x: clip;
+}
+
+@supports not (overflow: clip) {
+    body {
+        overflow-x: hidden;
+    }
+}
+
 @media (prefers-reduced-motion: no-preference) {
     @view-transition {
         navigation: auto;
