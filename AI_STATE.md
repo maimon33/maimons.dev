@@ -54,3 +54,7 @@
 ### 2026-12-21 — Business home page promoted
 - demo/index.html, projects.html, lab.html moved to the root (paths and noindex removed). Old home page moved to archive.html (noindex, no links to it). /demo/ now redirects to /.
 - Tailwind content back to `./*.html` only.
+### 2026-12-21 — Threads project page
+- New `threads.html` detail page (Always-Clock layout) and a Threads card in projects.html `#tools`; images `images/threads-hero.webp`, `images/threads-expanded.webp` come from the threads repo's `docs/screenshots` (regenerate there with `scripts/screenshots.js`).
+- Tools grid now has 5 cards (3 + 2).
+
