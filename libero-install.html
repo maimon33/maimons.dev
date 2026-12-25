@@ -112,9 +112,9 @@
                         <h2 class="font-headline text-2xl font-bold tracking-tight mt-2">Add a Linux server</h2>
                     </div>
                     <div class="md:col-span-8 min-w-0 space-y-4 text-on-surface-variant leading-relaxed">
-                        <p>On the page, create a code and choose Linux under "Specify target". It gives you this line with your address and code filled in. A code works once, for 15 minutes.</p>
+                        <p>On the page, create a code and choose Linux under "Specify target". Copy the line from there: it holds your code, and the address that agents use on your Cloudflare account. A code works once, for 15 minutes.</p>
                         <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>curl -fsSL https://raw.githubusercontent.com/maimon33/libero/main/install.sh \
-  | sudo sh -s -- https://libero.example.com CODE</code></pre>
+  | sudo sh -s -- https://libero-hub.YOUR-ACCOUNT.workers.dev CODE</code></pre>
                         <p>When a new version is out, the agent's page shows the command that updates it.</p>
                     </div>
                 </li>
@@ -126,7 +126,7 @@
                     <div class="md:col-span-8 min-w-0 space-y-4 text-on-surface-variant leading-relaxed">
                         <p>Choose Kubernetes as the target, and run this where <code class="font-label text-on-surface">kubectl</code> works. It shows the cluster's name and asks before it installs.</p>
                         <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>curl -fsSL https://raw.githubusercontent.com/maimon33/libero/main/install-k8s.sh \
-  | sh -s -- https://libero.example.com CODE</code></pre>
+  | sh -s -- https://libero-hub.YOUR-ACCOUNT.workers.dev CODE</code></pre>
                         <p>One agent watches the whole cluster. It may only list pods and nodes.</p>
                     </div>
                 </li>
@@ -138,7 +138,7 @@
                     <div class="md:col-span-8 min-w-0 space-y-4 text-on-surface-variant leading-relaxed">
                         <p>Choose Windows as the target, and run this in PowerShell as administrator:</p>
                         <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>&amp; ([scriptblock]::Create((irm https://raw.githubusercontent.com/maimon33/libero/main/install.ps1))) `
-  https://libero.example.com CODE</code></pre>
+  https://libero-hub.YOUR-ACCOUNT.workers.dev CODE</code></pre>
                         <p>On Windows, the agent has only the system and website monitors for now.</p>
                     </div>
                 </li>
