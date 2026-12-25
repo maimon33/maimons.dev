@@ -132,6 +132,7 @@
                 <div class="space-y-4 text-on-surface-variant leading-relaxed">
                     <p>Passwords and keys are removed from log lines before they leave a server, but no filter catches everything. Only allow logs you'd be comfortable sharing.</p>
                     <p>Someone who takes over the hub could change the page itself and trick you into typing a secret there. They still couldn't make an agent do more than its machine allows.</p>
+                    <p>Agents use their own public address on workers.dev. Only three requests work there, and the hub checks each one. Nobody gets in that way, but someone could flood it until the day's free requests run out. The hub then pauses until midnight UTC, while the agents keep watching.</p>
                     <p>In Kubernetes, the agent's key is kept in a Secret. Anyone who can read Secrets in its namespace can pretend to be that agent.</p>
                 </div>
             </div>
