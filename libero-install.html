@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Install Libero | Linux, Windows and Kubernetes</title>
+    <meta name="description" content="Set up the Libero hub on your own Cloudflare account, then add Linux, Windows and Kubernetes with one command each." />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#131313" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="maimons.dev" />
+    <meta property="og:title" content="Install Libero | Linux, Windows and Kubernetes" />
+    <meta property="og:description" content="Set up the Libero hub on your own Cloudflare account, then add Linux, Windows and Kubernetes with one command each." />
+    <meta property="og:url" content="https://www.maimons.dev/libero-install.html" />
+    <meta property="og:image" content="https://www.maimons.dev/images/3d-logo.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=block&amp;display=block" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .commit-pulse {
+            position: relative;
+        }
+
+        .commit-pulse::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: #4edea3;
+            opacity: 0.4;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .commit-pulse::after {
+                animation: pulse 2s infinite;
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: translate(-50%, -50%) scale(1);
+                opacity: 0.4;
+            }
+
+            100% {
+                transform: translate(-50%, -50%) scale(2.5);
+                opacity: 0;
+            }
+        }
+
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+    <script type="speculationrules">
+        {"prerender": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+</head>
+
+<body class="selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
+    <nav class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-8 py-6 bg-background/85 backdrop-blur-xl border-b border-outline-variant/10">
+        <div class="flex items-center gap-2">
+            <a class="text-sm font-label font-medium tracking-widest text-on-surface/60 hover:text-primary transition-colors uppercase" href="projects.html">← Projects</a>
+            <span class="text-on-surface/20 mx-2">/</span>
+            <a class="hidden sm:inline text-sm font-label font-medium tracking-widest text-on-surface/60 hover:text-primary transition-colors uppercase" href="libero.html">Libero</a>
+            <span class="hidden sm:inline text-on-surface/20 mx-2">/</span>
+            <span aria-current="page" class="font-headline font-bold text-lg tracking-tighter text-on-surface">Install</span>
+        </div>
+        <a class="hidden sm:inline text-sm font-label font-medium tracking-widest text-primary hover:text-primary-container transition-colors uppercase" href="https://github.com/maimon33/libero">Repository</a>
+    </nav>
+    <main class="flex-1 flex flex-col">
+        <section class="relative pt-32 pb-16 px-8 max-w-7xl mx-auto w-full flex flex-col items-start gap-8">
+            <div class="flex items-center gap-3">
+                <div class="w-2 h-2 rounded-full bg-secondary commit-pulse"></div>
+                <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Install guide</span>
+            </div>
+            <h1 class="font-headline text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight text-on-surface max-w-4xl leading-[1.1]">One command each.</h1>
+            <p class="font-body text-lg text-outline max-w-2xl leading-relaxed">You need a domain on Cloudflare and Node 22 or later on your computer. The machines need nothing extra.</p>
+        </section>
+        <section class="px-8 pb-24">
+            <ol class="max-w-7xl mx-auto space-y-16">
+                <li class="grid md:grid-cols-12 gap-4 md:gap-10">
+                    <div class="md:col-span-4">
+                        <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Step 1</span>
+                        <h2 class="font-headline text-2xl font-bold tracking-tight mt-2">Set up the hub</h2>
+                    </div>
+                    <div class="md:col-span-8 min-w-0 space-y-4 text-on-surface-variant leading-relaxed">
+                        <p>Run this on your computer:</p>
+                        <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>curl -fsSL https://raw.githubusercontent.com/maimon33/libero/main/setup-hub.sh | bash</code></pre>
+                        <p>It asks for a Cloudflare token (with a link that fills in the permissions), an address such as <code class="font-label text-on-surface">libero.example.com</code> and your email. Then it adds the login rules, deploys the page and checks from outside that it's locked. Delete the token when it's done.</p>
+                        <p>Rather not install anything? <a class="text-primary hover:underline underline-offset-4" href="https://github.com/maimon33/libero/fork">Fork the repo</a> to run it on your own Cloudflare account, and let GitHub do the setup. The <a class="text-primary hover:underline underline-offset-4" href="https://github.com/maimon33/libero/blob/main/docs/hub.md#from-your-own-fork">fork guide</a> has the steps.</p>
+                    </div>
+                </li>
+                <li class="grid md:grid-cols-12 gap-4 md:gap-10">
+                    <div class="md:col-span-4">
+                        <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Step 2</span>
+                        <h2 class="font-headline text-2xl font-bold tracking-tight mt-2">Add a Linux server</h2>
+                    </div>
+                    <div class="md:col-span-8 min-w-0 space-y-4 text-on-surface-variant leading-relaxed">
+                        <p>On the page, create a code and choose Linux under "Specify target". It gives you this line with your address and code filled in. A code works once, for 15 minutes.</p>
+                        <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>curl -fsSL https://raw.githubusercontent.com/maimon33/libero/main/install.sh \
+  | sudo sh -s -- https://libero.example.com CODE</code></pre>
+                        <p>Run the same line again later to update.</p>
+                    </div>
+                </li>
+                <li class="grid md:grid-cols-12 gap-4 md:gap-10">
+                    <div class="md:col-span-4">
+                        <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Step 3</span>
+                        <h2 class="font-headline text-2xl font-bold tracking-tight mt-2">Or a Kubernetes cluster</h2>
+                    </div>
+                    <div class="md:col-span-8 min-w-0 space-y-4 text-on-surface-variant leading-relaxed">
+                        <p>Choose Kubernetes as the target, and run this where <code class="font-label text-on-surface">kubectl</code> works. It shows the cluster's name and asks before it installs.</p>
+                        <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>curl -fsSL https://raw.githubusercontent.com/maimon33/libero/main/install-k8s.sh \
+  | sh -s -- https://libero.example.com CODE</code></pre>
+                        <p>One agent watches the whole cluster. It may only list pods and nodes.</p>
+                    </div>
+                </li>
+                <li class="grid md:grid-cols-12 gap-4 md:gap-10">
+                    <div class="md:col-span-4">
+                        <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Step 4</span>
+                        <h2 class="font-headline text-2xl font-bold tracking-tight mt-2">Or a Windows machine</h2>
+                    </div>
+                    <div class="md:col-span-8 min-w-0 space-y-4 text-on-surface-variant leading-relaxed">
+                        <p>Choose Windows as the target, and run this in PowerShell as administrator:</p>
+                        <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>&amp; ([scriptblock]::Create((irm https://raw.githubusercontent.com/maimon33/libero/main/install.ps1))) `
+  https://libero.example.com CODE</code></pre>
+                        <p>On Windows, the agent has only the system monitor for now.</p>
+                    </div>
+                </li>
+                <li class="grid md:grid-cols-12 gap-4 md:gap-10">
+                    <div class="md:col-span-4">
+                        <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Step 5</span>
+                        <h2 class="font-headline text-2xl font-bold tracking-tight mt-2">Approve it and give it a job</h2>
+                    </div>
+                    <div class="md:col-span-8 min-w-0 space-y-4 text-on-surface-variant leading-relaxed">
+                        <p>The agent shows a fingerprint, and so does the page. If they match, approve it. Then open the agent and choose its job.</p>
+                        <p>A new Linux agent may only run the system monitor. To allow logs or Docker, list them in <code class="font-label text-on-surface">/etc/libero/policy.json</code> on that server:</p>
+                        <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>{
+  "jobs": ["system", "logs"],
+  "log_files": ["/var/log/nginx/*.log"],
+  "log_units": ["nginx"],
+  "docker": "",
+  "model": true
+}</code></pre>
+                        <p>Then run <code class="font-label text-on-surface">sudo systemctl restart liberod</code>. The agent also needs permission to read those logs, which the <a class="text-primary hover:underline underline-offset-4" href="https://github.com/maimon33/libero/blob/main/docs/hub.md#what-the-machine-allows">full guide</a> explains.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+        <section class="py-24 px-8 text-center bg-surface">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="font-headline text-4xl font-bold text-on-surface mb-6">Curious what it can see?</h2>
+                <p class="text-on-surface-variant leading-relaxed mb-10">The install scripts are short enough to read before you run them.</p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a class="w-full sm:w-auto px-8 py-4 bg-surface-container-highest text-primary outline outline-1 outline-outline-variant/15 rounded-lg font-label font-bold hover:bg-surface-bright transition-colors" href="libero-security.html">How it stays safe</a>
+                    <a class="w-full sm:w-auto px-8 py-4 bg-surface-container-highest text-primary outline outline-1 outline-outline-variant/15 rounded-lg font-label font-bold hover:bg-surface-bright transition-colors" href="https://github.com/maimon33/libero/blob/main/docs/hub.md">Full guide</a>
+                </div>
+            </div>
+        </section>
+    </main>
+        <footer class="bg-[#131313] dark:bg-[#131313] border-t border-[#E5E2E1]/15 w-full bottom-0">
+            <div
+                class="flex flex-col md:flex-row justify-between items-center w-full px-8 py-12 max-w-7xl mx-auto gap-4">
+                <span class="text-[#E5E2E1] font-bold font-headline text-sm tracking-tight">© 2026 Assi
+                    Maimon</span>
+                <div class="flex items-center gap-8">
+                    <a class="font-headline text-sm tracking-tight text-[#E5E2E1]/60 hover:text-[#ADC6FF] transition-colors duration-300"
+                        href="https://github.com/maimon33/libero" target="_blank">GitHub</a>
+                    <a class="font-headline text-sm tracking-tight text-[#E5E2E1]/60 hover:text-[#ADC6FF] transition-colors duration-300"
+                        href="https://www.linkedin.com/in/assi-maimon-00685122/" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </footer>
+</body>
+
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Libero | Small Agents That Watch Your Servers and Clusters</title>
+    <meta name="description" content="Libero puts small watch-only agents on your servers and Kubernetes clusters, and gives you one page to manage them. It runs on your own Cloudflare account." />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#131313" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="maimons.dev" />
+    <meta property="og:title" content="Libero | Small Agents That Watch Your Servers and Clusters" />
+    <meta property="og:description" content="Libero puts small watch-only agents on your servers and Kubernetes clusters, and gives you one page to manage them. It runs on your own Cloudflare account." />
+    <meta property="og:url" content="https://www.maimons.dev/libero.html" />
+    <meta property="og:image" content="https://www.maimons.dev/images/3d-logo.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=arrow_outward,block,cloud_sync,deployed_code,description,inventory_2,monitoring,savings&amp;display=block" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .commit-pulse {
+            position: relative;
+        }
+
+        .commit-pulse::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: #4edea3;
+            opacity: 0.4;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .commit-pulse::after {
+                animation: pulse 2s infinite;
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: translate(-50%, -50%) scale(1);
+                opacity: 0.4;
+            }
+
+            100% {
+                transform: translate(-50%, -50%) scale(2.5);
+                opacity: 0;
+            }
+        }
+
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+    <script type="speculationrules">
+        {"prerender": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+</head>
+
+<body class="selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
+    <nav class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-8 py-6 bg-background/85 backdrop-blur-xl border-b border-outline-variant/10">
+        <div class="flex items-center gap-2">
+            <a class="text-sm font-label font-medium tracking-widest text-on-surface/60 hover:text-primary transition-colors uppercase" href="projects.html">← Projects</a>
+            <span class="text-on-surface/20 mx-2">/</span>
+            <span aria-current="page" class="font-headline font-bold text-lg tracking-tighter text-on-surface">Libero</span>
+        </div>
+        <a class="hidden sm:inline text-sm font-label font-medium tracking-widest text-primary hover:text-primary-container transition-colors uppercase" href="https://github.com/maimon33/libero">Repository</a>
+    </nav>
+    <main class="flex-1 flex flex-col">
+        <section class="relative pt-32 pb-16 px-8 max-w-7xl mx-auto w-full flex flex-col items-start gap-8">
+            <div class="flex items-center gap-3">
+                <div class="w-2 h-2 rounded-full bg-secondary commit-pulse"></div>
+                <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Self-hosted • Linux, Windows &amp; Kubernetes</span>
+            </div>
+            <h1 class="font-headline text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight text-on-surface max-w-4xl leading-[1.1]">One page for every machine you look after.</h1>
+            <p class="font-body text-lg text-outline max-w-2xl leading-relaxed">Libero puts a small agent on each server or cluster. It watches one thing well, reports what it finds, and can ask an AI model what the problem most likely means. You manage them all from one page on your own Cloudflare account.</p>
+            <div class="flex flex-wrap gap-4 pt-2">
+                <a class="bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed px-8 py-4 rounded-lg font-label font-bold tracking-wide hover:opacity-90 transition-opacity flex items-center gap-2" href="libero-install.html">Install</a>
+                <a class="px-8 py-4 bg-surface-container-highest text-primary outline outline-1 outline-outline-variant/15 rounded-lg font-label font-bold hover:bg-surface-bright transition-colors" href="libero-security.html">How it stays safe</a>
+            </div>
+        </section>
+        <section class="px-8 pb-24 overflow-hidden">
+            <div class="max-w-6xl mx-auto relative">
+                <div class="absolute -top-40 -right-40 w-96 h-96 bg-primary/5 blur-[120px] rounded-full"></div>
+                <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-secondary/5 blur-[120px] rounded-full"></div>
+                <img alt="The Libero page with example data: two open issues with short AI explanations, and a card for each of three agents with its job, memory, disk and AI spend"
+                    class="relative w-full h-auto rounded-xl outline outline-1 outline-outline-variant/20"
+                    src="images/libero-hub.webp" width="1600" height="1028" fetchpriority="high" />
+                <p class="relative text-xs text-outline mt-4 text-center">Shown with example data.</p>
+            </div>
+        </section>
+        <section class="bg-surface-container-low py-24 md:py-32 px-8">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-6">Each agent has one job.</h2>
+                <p class="font-body text-on-surface-variant leading-relaxed mb-10 max-w-2xl">You choose it on the page, along with the AI model and how much it may spend in a day. The agent picks up a change within seconds.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-4xl">
+                        <div class="flex items-start gap-4">
+                            <span aria-hidden="true" class="material-symbols-outlined text-secondary pt-1">monitoring</span>
+                            <div>
+                                <h3 class="font-headline font-bold text-on-surface">System monitor</h3>
+                                <p class="text-sm text-outline">Load, memory and disk against the limits you set. Two readings in a row decide, so a short spike stays quiet.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span aria-hidden="true" class="material-symbols-outlined text-secondary pt-1">description</span>
+                            <div>
+                                <h3 class="font-headline font-bold text-on-surface">Log watcher</h3>
+                                <p class="text-sm text-outline">Files and systemd services, matched against your patterns. Repeats are counted as one issue.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span aria-hidden="true" class="material-symbols-outlined text-primary pt-1">inventory_2</span>
+                            <div>
+                                <h3 class="font-headline font-bold text-on-surface">Docker watcher</h3>
+                                <p class="text-sm text-outline">Containers that crash, keep restarting or fail their health check.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span aria-hidden="true" class="material-symbols-outlined text-primary pt-1">deployed_code</span>
+                            <div>
+                                <h3 class="font-headline font-bold text-on-surface">Kubernetes watcher</h3>
+                                <p class="text-sm text-outline">Pods that crash, run out of memory, or can't start or be scheduled, and nodes in trouble. Ten broken copies make one issue.</p>
+                            </div>
+                        </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-24 md:py-32 px-8">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-surface-container-high p-8 rounded-lg outline outline-1 outline-outline-variant/10">
+                    <span aria-hidden="true" class="material-symbols-outlined text-secondary mb-4 block">block</span>
+                    <h3 class="font-headline font-bold text-xl mb-2">Watches, never touches</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">The agents only read and report. You get alerts on the page, and by Slack, Telegram, email or webhook if you like.</p>
+                </div>
+                <div class="bg-surface-container-high p-8 rounded-lg outline outline-1 outline-outline-variant/10">
+                    <span aria-hidden="true" class="material-symbols-outlined text-primary mb-4 block">cloud_sync</span>
+                    <h3 class="font-headline font-bold text-xl mb-2">No server to run</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">The page runs on Cloudflare Workers. A few machines fit in the free plan, and it sleeps when nothing happens.</p>
+                </div>
+                <div class="bg-surface-container-high p-8 rounded-lg outline outline-1 outline-outline-variant/10">
+                    <span aria-hidden="true" class="material-symbols-outlined text-tertiary mb-4 block">savings</span>
+                    <h3 class="font-headline font-bold text-xl mb-2">AI with a limit</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">Every agent has a daily credit. The hub checks it before each call, and shows spend, tokens and latency.</p>
+                </div>
+            </div>
+        </section>
+        <section class="py-24 px-8 text-center bg-surface">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="font-headline text-4xl font-bold text-on-surface mb-6">Two commands and an approval.</h2>
+                <p class="text-on-surface-variant leading-relaxed mb-10">Set up the page, install an agent, and approve it when the fingerprints match. Or fork the repo to run it on your own Cloudflare account.</p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a class="w-full sm:w-auto px-8 py-4 bg-surface-container-highest text-primary outline outline-1 outline-outline-variant/15 rounded-lg font-label font-bold hover:bg-surface-bright transition-colors" href="libero-install.html">Install guide</a>
+                    <a class="w-full sm:w-auto px-8 py-4 bg-surface-container-highest text-primary outline outline-1 outline-outline-variant/15 rounded-lg font-label font-bold hover:bg-surface-bright transition-colors" href="https://github.com/maimon33/libero/fork">Fork the repo</a>
+                </div>
+            </div>
+        </section>
+    </main>
+        <footer class="bg-[#131313] dark:bg-[#131313] border-t border-[#E5E2E1]/15 w-full bottom-0">
+            <div
+                class="flex flex-col md:flex-row justify-between items-center w-full px-8 py-12 max-w-7xl mx-auto gap-4">
+                <span class="text-[#E5E2E1] font-bold font-headline text-sm tracking-tight">© 2026 Assi
+                    Maimon</span>
+                <div class="flex items-center gap-8">
+                    <a class="font-headline text-sm tracking-tight text-[#E5E2E1]/60 hover:text-[#ADC6FF] transition-colors duration-300"
+                        href="https://github.com/maimon33/libero" target="_blank">GitHub</a>
+                    <a class="font-headline text-sm tracking-tight text-[#E5E2E1]/60 hover:text-[#ADC6FF] transition-colors duration-300"
+                        href="https://www.linkedin.com/in/assi-maimon-00685122/" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </footer>
+</body>
+
+</html>
