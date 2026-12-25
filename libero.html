@@ -19,7 +19,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=arrow_outward,block,cloud_sync,deployed_code,description,inventory_2,monitoring,savings&amp;display=block" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=arrow_outward,block,cloud_sync,deployed_code,description,inventory_2,language,monitoring,savings&amp;display=block" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <style>
         .material-symbols-outlined {
@@ -88,7 +88,7 @@
                 <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Self-hosted • Linux, Windows &amp; Kubernetes</span>
             </div>
             <h1 class="font-headline text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight text-on-surface max-w-4xl leading-[1.1]">One page for every machine you look after.</h1>
-            <p class="font-body text-lg text-outline max-w-2xl leading-relaxed">Libero puts a small agent on each server or cluster. It watches one thing well, reports what it finds, and can ask an AI model what the problem most likely means. You manage them all from one page on your own Cloudflare account.</p>
+            <p class="font-body text-lg text-outline max-w-2xl leading-relaxed">Libero puts a small agent on each server or cluster. It watches what you choose, reports what it finds, and can ask an AI model what the problem most likely means. You manage them all from one page on your own Cloudflare account.</p>
             <div class="flex flex-wrap gap-4 pt-2">
                 <a class="bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed px-8 py-4 rounded-lg font-label font-bold tracking-wide hover:opacity-90 transition-opacity flex items-center gap-2" href="libero-install.html">Install</a>
                 <a class="px-8 py-4 bg-surface-container-highest text-primary outline outline-1 outline-outline-variant/15 rounded-lg font-label font-bold hover:bg-surface-bright transition-colors" href="libero-security.html">How it stays safe</a>
@@ -98,7 +98,7 @@
             <div class="max-w-6xl mx-auto relative">
                 <div class="absolute -top-40 -right-40 w-96 h-96 bg-primary/5 blur-[120px] rounded-full"></div>
                 <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-secondary/5 blur-[120px] rounded-full"></div>
-                <img alt="The Libero page with example data: two open issues with short AI explanations, and a card for each of three agents with its job, memory, disk and AI spend"
+                <img alt="The Libero page with example data: two open issues with short AI explanations, and a card for each of three agents with its jobs, uptime, memory, disk and AI spend"
                     class="relative w-full h-auto rounded-xl outline outline-1 outline-outline-variant/20"
                     src="images/libero-hub.webp" width="1600" height="1028" fetchpriority="high" />
                 <p class="relative text-xs text-outline mt-4 text-center">Shown with example data.</p>
@@ -106,14 +106,21 @@
         </section>
         <section class="bg-surface-container-low py-24 md:py-32 px-8">
             <div class="max-w-7xl mx-auto">
-                <h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-6">Each agent has one job.</h2>
-                <p class="font-body text-on-surface-variant leading-relaxed mb-10 max-w-2xl">You choose it on the page, along with the AI model and how much it may spend in a day. The agent picks up a change within seconds.</p>
+                <h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-6">One agent, as many jobs as you need.</h2>
+                <p class="font-body text-on-surface-variant leading-relaxed mb-10 max-w-2xl">You tick them on the page, and choose the AI model and how much it may spend in a day. The agent picks up a change within seconds.</p>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-4xl">
                         <div class="flex items-start gap-4">
                             <span aria-hidden="true" class="material-symbols-outlined text-secondary pt-1">monitoring</span>
                             <div>
                                 <h3 class="font-headline font-bold text-on-surface">System monitor</h3>
                                 <p class="text-sm text-outline">Load, memory and disk against the limits you set. Two readings in a row decide, so a short spike stays quiet.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span aria-hidden="true" class="material-symbols-outlined text-secondary pt-1">language</span>
+                            <div>
+                                <h3 class="font-headline font-bold text-on-surface">Website monitor</h3>
+                                <p class="text-sm text-outline">Sites that stop answering, and certificates that are about to end. It opens public addresses only, unless the machine allows more.</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-4">
@@ -141,11 +148,21 @@
             </div>
         </section>
         <section class="py-24 md:py-32 px-8">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-6">See what led up to it.</h2>
+                <p class="font-body text-on-surface-variant leading-relaxed mb-10 max-w-2xl">Each machine has its own page with 30 days of memory, disk and load. If the machine allows it, you can also ask for a quick look at its disks, processes, ports or logs, without opening a terminal.</p>
+                <img alt="An agent's page with example data: charts of memory, disk and load for the last 24 hours, buttons for five read-only checks, and a table of disk use"
+                    class="w-full h-auto rounded-xl outline outline-1 outline-outline-variant/20"
+                    src="images/libero-agent.webp" width="1600" height="892" loading="lazy" />
+                <p class="text-xs text-outline mt-4 text-center">Shown with example data.</p>
+            </div>
+        </section>
+        <section class="pb-24 md:pb-32 px-8">
             <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div class="bg-surface-container-high p-8 rounded-lg outline outline-1 outline-outline-variant/10">
                     <span aria-hidden="true" class="material-symbols-outlined text-secondary mb-4 block">block</span>
                     <h3 class="font-headline font-bold text-xl mb-2">Watches, never touches</h3>
-                    <p class="text-sm text-on-surface-variant leading-relaxed">The agents only read and report. You get alerts on the page, and by Slack, Telegram, email or webhook if you like.</p>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">The agents only read and report. You get alerts on the page, and by Slack, Telegram, email or webhook if you like. Mute a machine while you work on it.</p>
                 </div>
                 <div class="bg-surface-container-high p-8 rounded-lg outline outline-1 outline-outline-variant/10">
                     <span aria-hidden="true" class="material-symbols-outlined text-primary mb-4 block">cloud_sync</span>
