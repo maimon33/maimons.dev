@@ -5,7 +5,7 @@
 - Static multi-page HTML styled with Tailwind CSS v3 (CLI build), deployed to S3 (`www.maimons.dev`) via GitHub Actions.
 
 ## Key files
-- `index.html` — business home page (promoted from /demo on 2026-12-21). Sections: hero (`#top`), problems (`#help`), engagements (`#engagements`), experience timeline + testimonial (`#experience`), 3 featured projects (`#projects`), about (`#about`), contact + form (`#contact`). Nav/footer sit between `<!-- NAV -->`/`<!-- FOOTER -->` markers and are repeated in projects.html and lab.html.
+- `index.html` — business home page (promoted from /demo on 2026-12-21). Sections: hero (`#top`), problems (`#help`), engagements (`#engagements`), experience timeline + testimonial (`#experience`), 4 featured projects (`#projects`), about (`#about`), contact + form (`#contact`). Nav/footer sit between `<!-- NAV -->`/`<!-- FOOTER -->` markers and are repeated in projects.html and lab.html.
 - `projects.html` — infrastructure projects + open-source tools. Project detail pages link back here ("← Projects").
 - `lab.html` — hobby apps (Cookbook, Games, Piano, do); cards open the live sites.
 - `archive.html` — the previous portfolio home page, kept reachable but unlinked and `noindex`.
@@ -57,4 +57,7 @@
 ### 2026-12-21 — Threads project page
 - New `threads.html` detail page (Always-Clock layout) and a Threads card in projects.html `#tools`; images `images/threads-hero.webp`, `images/threads-expanded.webp` come from the threads repo's `docs/screenshots` (regenerate there with `scripts/screenshots.js`).
 - Tools grid now has 5 cards (3 + 2).
-
+### 2026-12-25 — Libero project pages
+- New `libero.html` (overview), `libero-install.html` and `libero-security.html`, linked from a full-width card in projects.html `#architecture` and a fourth featured card on the home page (grid is now 2 x 2 from 768px).
+- `images/libero-hub.webp` is a screenshot of the libero repo's hub page with made-up data. Longer docs live in that repo (`docs/hub.md`).
+- These three pages have a solid nav bar, because code blocks scroll under it.
