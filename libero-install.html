@@ -115,7 +115,7 @@
                         <p>On the page, create a code and choose Linux under "Specify target". It gives you this line with your address and code filled in. A code works once, for 15 minutes.</p>
                         <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>curl -fsSL https://raw.githubusercontent.com/maimon33/libero/main/install.sh \
   | sudo sh -s -- https://libero.example.com CODE</code></pre>
-                        <p>Run the same line again later to update.</p>
+                        <p>When a new version is out, the agent's page shows the command that updates it.</p>
                     </div>
                 </li>
                 <li class="grid md:grid-cols-12 gap-4 md:gap-10">
@@ -139,19 +139,20 @@
                         <p>Choose Windows as the target, and run this in PowerShell as administrator:</p>
                         <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>&amp; ([scriptblock]::Create((irm https://raw.githubusercontent.com/maimon33/libero/main/install.ps1))) `
   https://libero.example.com CODE</code></pre>
-                        <p>On Windows, the agent has only the system monitor for now.</p>
+                        <p>On Windows, the agent has only the system and website monitors for now.</p>
                     </div>
                 </li>
                 <li class="grid md:grid-cols-12 gap-4 md:gap-10">
                     <div class="md:col-span-4">
                         <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Step 5</span>
-                        <h2 class="font-headline text-2xl font-bold tracking-tight mt-2">Approve it and give it a job</h2>
+                        <h2 class="font-headline text-2xl font-bold tracking-tight mt-2">Approve it and give it jobs</h2>
                     </div>
                     <div class="md:col-span-8 min-w-0 space-y-4 text-on-surface-variant leading-relaxed">
-                        <p>The agent shows a fingerprint, and so does the page. If they match, approve it. Then open the agent and choose its job.</p>
-                        <p>A new Linux agent may only run the system monitor. To allow logs or Docker, list them in <code class="font-label text-on-surface">/etc/libero/policy.json</code> on that server:</p>
+                        <p>The agent shows a fingerprint, and so does the page. If they match, approve it. Then open the agent and tick its jobs.</p>
+                        <p>A new Linux agent may only monitor the system and public websites. To allow logs, Docker or read-only checks, list them in <code class="font-label text-on-surface">/etc/libero/policy.json</code> on that server:</p>
                         <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>{
-  "jobs": ["system", "logs"],
+  "jobs": ["system", "websites", "logs"],
+  "checks": ["disk", "processes", "ports", "service", "logs"],
   "log_files": ["/var/log/nginx/*.log"],
   "log_units": ["nginx"],
   "docker": "",
