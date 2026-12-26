@@ -63,3 +63,4 @@
 - These three pages have a solid nav bar, because code blocks scroll under it.
 - Updated for agents v0.2.0: several jobs, website monitor, read-only checks, history. New `images/libero-agent.webp`, also with made-up data.
 - Updated for agents v0.3.0: AWS agent on Lambda, one line per job (`allow.sh`). New `images/libero-aws.webp`, also with made-up data.
+- Updated for agents v0.4.0: a page for each report with a discussion, outcomes and notes. New `images/libero-report.webp`, also with made-up data. Never use names from real servers in examples.
