@@ -62,3 +62,4 @@
 - `images/libero-hub.webp` is a screenshot of the libero repo's hub page with made-up data. Longer docs live in that repo (`docs/hub.md`).
 - These three pages have a solid nav bar, because code blocks scroll under it.
 - Updated for agents v0.2.0: several jobs, website monitor, read-only checks, history. New `images/libero-agent.webp`, also with made-up data.
+- Updated for agents v0.3.0: AWS agent on Lambda, one line per job (`allow.sh`). New `images/libero-aws.webp`, also with made-up data.
