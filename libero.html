@@ -134,7 +134,7 @@
                             <span aria-hidden="true" class="material-symbols-outlined text-primary pt-1">inventory_2</span>
                             <div>
                                 <h3 class="font-headline font-bold text-on-surface">Docker watcher</h3>
-                                <p class="text-sm text-outline">Containers that crash, keep restarting or fail their health check.</p>
+                                <p class="text-sm text-outline">Containers that crash, run out of memory, keep restarting or fail their health check. It knows a crash from a container that someone stopped.</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-4">
@@ -149,6 +149,17 @@
         </section>
         <section class="py-24 md:py-32 px-8">
             <div class="max-w-6xl mx-auto">
+                <h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-6">Ask what really happened.</h2>
+                <p class="font-body text-on-surface-variant leading-relaxed mb-6 max-w-2xl">Every report has its own page with the facts behind it: what the machine saw, the lines around it, and what happened in the hours before. Ask the AI about it there, or copy the whole case for the AI you already use.</p>
+                <p class="font-body text-on-surface-variant leading-relaxed mb-10 max-w-2xl">Then say how it ended. Libero remembers that, along with your notes about the machine, and uses both the next time.</p>
+                <img alt="A report's page with example data: facts about a container that was stopped, how the machine was at that time, a question to the AI, and its answer with an offer to run a check"
+                    class="w-full h-auto rounded-xl outline outline-1 outline-outline-variant/20"
+                    src="images/libero-report.webp" width="1600" height="1945" loading="lazy" />
+                <p class="text-xs text-outline mt-4 text-center">Shown with example data.</p>
+            </div>
+        </section>
+        <section class="bg-surface-container-low py-24 md:py-32 px-8">
+            <div class="max-w-6xl mx-auto">
                 <h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-6">See what led up to it.</h2>
                 <p class="font-body text-on-surface-variant leading-relaxed mb-10 max-w-2xl">Each machine has its own page with 30 days of memory, disk and load. If the machine allows it, you can also ask for a quick look at its disks, processes, ports or logs, without opening a terminal.</p>
                 <img alt="An agent's page with example data: charts of memory, disk and load for the last 24 hours, buttons for five read-only checks, and a table of disk use"
@@ -157,7 +168,7 @@
                 <p class="text-xs text-outline mt-4 text-center">Shown with example data.</p>
             </div>
         </section>
-        <section class="bg-surface-container-low py-24 md:py-32 px-8">
+        <section class="py-24 md:py-32 px-8">
             <div class="max-w-6xl mx-auto">
                 <h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-6">And one for the whole AWS account.</h2>
                 <p class="font-body text-on-surface-variant leading-relaxed mb-10 max-w-2xl">A Lambda function sleeps until something matters: the root user signs in, a new key appears, a bucket goes public, a task keeps crashing. It also checks security settings every hour, finds what you pay for but don't use, and tells you when a day costs far more than usual.</p>
@@ -167,7 +178,7 @@
                 <p class="text-xs text-outline mt-4 text-center">Shown with example data.</p>
             </div>
         </section>
-        <section class="py-24 md:py-32 px-8">
+        <section class="bg-surface-container-low py-24 md:py-32 px-8">
             <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div class="bg-surface-container-high p-8 rounded-lg outline outline-1 outline-outline-variant/10">
                     <span aria-hidden="true" class="material-symbols-outlined text-secondary mb-4 block">block</span>

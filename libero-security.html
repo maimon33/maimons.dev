@@ -137,7 +137,7 @@
                 <div class="bg-surface-container-high p-8 rounded-lg outline outline-1 outline-outline-variant/10">
                     <span aria-hidden="true" class="material-symbols-outlined text-tertiary mb-4 block">savings</span>
                     <h3 class="font-headline font-bold text-xl mb-2">AI on a leash</h3>
-                    <p class="text-sm text-on-surface-variant leading-relaxed">The AI key stays in the hub. The model gets no tools, so a hostile log line can at worst cause a wrong explanation.</p>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">The AI key stays in the hub. The model can't act on anything. It may offer a read-only check or a note, and a person decides. So a hostile log line can at worst cause a wrong answer.</p>
                 </div>
             </div>
         </section>
@@ -145,8 +145,8 @@
             <div class="max-w-3xl mx-auto">
                 <h2 class="font-headline text-3xl font-bold tracking-tight mb-6">What it can't promise</h2>
                 <div class="space-y-4 text-on-surface-variant leading-relaxed">
-                    <p>Passwords and keys are removed from log lines before they leave a server, but no filter catches everything. Only allow logs you'd be comfortable sharing.</p>
-                    <p>Someone who takes over the hub could change the page itself and trick you into typing a secret there. They still couldn't make an agent do more than its machine allows. They could read what the hub keeps: the alerts, the history and the last 10 check answers of each agent.</p>
+                    <p>A log match is sent with the 10 lines before it. Passwords and keys are removed before anything leaves a server, but no filter catches everything. Only allow logs you'd be comfortable sharing.</p>
+                    <p>Someone who takes over the hub could change the page itself and trick you into typing a secret there. They still couldn't make an agent do more than its machine allows. They could read what the hub keeps: the reports with their discussions, your notes, the history and the last 10 check answers of each agent.</p>
                     <p>Agents use their own public address on workers.dev. Only four requests work there, and the hub checks each one. Nobody gets in that way, but someone could flood it until the day's free requests run out. The hub then pauses until midnight UTC, while the agents keep watching.</p>
                     <p>In Kubernetes, the agent's key is kept in a Secret. Anyone who can read Secrets in its namespace can pretend to be that agent. In AWS, the same goes for its entry in Parameter Store.</p>
                 </div>
