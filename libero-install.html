@@ -145,20 +145,26 @@
                 <li class="grid md:grid-cols-12 gap-4 md:gap-10">
                     <div class="md:col-span-4">
                         <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Step 5</span>
+                        <h2 class="font-headline text-2xl font-bold tracking-tight mt-2">Or an AWS account</h2>
+                    </div>
+                    <div class="md:col-span-8 min-w-0 space-y-4 text-on-surface-variant leading-relaxed">
+                        <p>Choose AWS as the target, open AWS CloudShell as an administrator, and run this there. It shows the account and asks before it makes anything.</p>
+                        <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>curl -fsSL https://raw.githubusercontent.com/maimon33/libero/main/install-aws.sh \
+  | sh -s -- https://libero-hub.YOUR-ACCOUNT.workers.dev CODE</code></pre>
+                        <p>It sets up one Lambda function that only reads. The daily look at your costs is about $0.60 a month, because AWS charges for each request, and the rest is a few cents. The <a class="text-primary hover:underline underline-offset-4" href="https://github.com/maimon33/libero/blob/main/docs/aws.md">AWS guide</a> has the options, and how to remove it.</p>
+                    </div>
+                </li>
+                <li class="grid md:grid-cols-12 gap-4 md:gap-10">
+                    <div class="md:col-span-4">
+                        <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Step 6</span>
                         <h2 class="font-headline text-2xl font-bold tracking-tight mt-2">Approve it and give it jobs</h2>
                     </div>
                     <div class="md:col-span-8 min-w-0 space-y-4 text-on-surface-variant leading-relaxed">
                         <p>The agent shows a fingerprint, and so does the page. If they match, approve it. Then open the agent and tick its jobs.</p>
-                        <p>A new Linux agent may only monitor the system and public websites. To allow logs, Docker or read-only checks, list them in <code class="font-label text-on-surface">/etc/libero/policy.json</code> on that server:</p>
-                        <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>{
-  "jobs": ["system", "websites", "logs"],
-  "checks": ["disk", "processes", "ports", "service", "logs"],
-  "log_files": ["/var/log/nginx/*.log"],
-  "log_units": ["nginx"],
-  "docker": "",
-  "model": true
-}</code></pre>
-                        <p>Then run <code class="font-label text-on-surface">sudo systemctl restart liberod</code>. The agent also needs permission to read those logs, which the <a class="text-primary hover:underline underline-offset-4" href="https://github.com/maimon33/libero/blob/main/docs/hub.md#what-the-machine-allows">full guide</a> explains.</p>
+                        <p>A new Linux agent may only monitor the system and public websites. To allow more, press the question mark next to a job. It shows one line that you run on the server, or send to it through AWS Systems Manager. For example:</p>
+                        <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>curl -fsSL https://raw.githubusercontent.com/maimon33/libero/main/allow.sh \
+  | sudo sh -s -- logs --unit nginx --file '/var/log/nginx/*.log'</code></pre>
+                        <p>It adds to <code class="font-label text-on-surface">/etc/libero/policy.json</code> and gives the agent only the rights that the job needs. The <a class="text-primary hover:underline underline-offset-4" href="https://github.com/maimon33/libero/blob/main/docs/hub.md#what-the-machine-allows">full guide</a> has every setting.</p>
                     </div>
                 </li>
             </ol>

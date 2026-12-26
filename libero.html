@@ -85,10 +85,10 @@
         <section class="relative pt-32 pb-16 px-8 max-w-7xl mx-auto w-full flex flex-col items-start gap-8">
             <div class="flex items-center gap-3">
                 <div class="w-2 h-2 rounded-full bg-secondary commit-pulse"></div>
-                <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Self-hosted • Linux, Windows &amp; Kubernetes</span>
+                <span class="font-label text-xs tracking-[0.2em] text-secondary uppercase">Self-hosted • Linux, Windows, Kubernetes &amp; AWS</span>
             </div>
             <h1 class="font-headline text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight text-on-surface max-w-4xl leading-[1.1]">One page for every machine you look after.</h1>
-            <p class="font-body text-lg text-outline max-w-2xl leading-relaxed">Libero puts a small agent on each server or cluster. It watches what you choose, reports what it finds, and can ask an AI model what the problem most likely means. You manage them all from one page on your own Cloudflare account.</p>
+            <p class="font-body text-lg text-outline max-w-2xl leading-relaxed">Libero puts a small agent on each server, cluster or AWS account. It watches what you choose, reports what it finds, and can ask an AI model what the problem most likely means. You manage them all from one page on your own Cloudflare account.</p>
             <div class="flex flex-wrap gap-4 pt-2">
                 <a class="bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed px-8 py-4 rounded-lg font-label font-bold tracking-wide hover:opacity-90 transition-opacity flex items-center gap-2" href="libero-install.html">Install</a>
                 <a class="px-8 py-4 bg-surface-container-highest text-primary outline outline-1 outline-outline-variant/15 rounded-lg font-label font-bold hover:bg-surface-bright transition-colors" href="libero-security.html">How it stays safe</a>
@@ -157,7 +157,17 @@
                 <p class="text-xs text-outline mt-4 text-center">Shown with example data.</p>
             </div>
         </section>
-        <section class="pb-24 md:pb-32 px-8">
+        <section class="bg-surface-container-low py-24 md:py-32 px-8">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-6">And one for the whole AWS account.</h2>
+                <p class="font-body text-on-surface-variant leading-relaxed mb-10 max-w-2xl">A Lambda function sleeps until something matters: the root user signs in, a new key appears, a bucket goes public, a task keeps crashing. It also checks security settings every hour, finds what you pay for but don't use, and tells you when a day costs far more than usual.</p>
+                <img alt="An AWS account's page with example data: a new access key with an AI explanation, an open SSH port, a jump in spending, and a chart of spending per day"
+                    class="w-full h-auto rounded-xl outline outline-1 outline-outline-variant/20"
+                    src="images/libero-aws.webp" width="1600" height="1508" loading="lazy" />
+                <p class="text-xs text-outline mt-4 text-center">Shown with example data.</p>
+            </div>
+        </section>
+        <section class="py-24 md:py-32 px-8">
             <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div class="bg-surface-container-high p-8 rounded-lg outline outline-1 outline-outline-variant/10">
                     <span aria-hidden="true" class="material-symbols-outlined text-secondary mb-4 block">block</span>
