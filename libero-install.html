@@ -148,7 +148,7 @@
                         <h2 class="font-headline text-2xl font-bold tracking-tight mt-2">Or an AWS account</h2>
                     </div>
                     <div class="md:col-span-8 min-w-0 space-y-4 text-on-surface-variant leading-relaxed">
-                        <p>Choose AWS as the target, open AWS CloudShell as an administrator, and run this there. It shows the account and asks before it makes anything.</p>
+                        <p>Choose AWS as the target and run this as an administrator, in AWS CloudShell or in your own terminal with the AWS CLI. It asks for the region, shows the account, and asks before it makes anything.</p>
                         <pre class="text-left text-sm font-label bg-surface-container-lowest outline outline-1 outline-outline-variant/15 rounded-lg p-5 overflow-x-auto"><code>curl -fsSL https://raw.githubusercontent.com/maimon33/libero/main/install-aws.sh \
   | sh -s -- https://libero-hub.YOUR-ACCOUNT.workers.dev CODE</code></pre>
                         <p>It sets up one Lambda function that only reads. The daily look at your costs is about $0.60 a month, because AWS charges for each request, and the rest is a few cents. The <a class="text-primary hover:underline underline-offset-4" href="https://github.com/maimon33/libero/blob/main/docs/aws.md">AWS guide</a> has the options, and how to remove it.</p>
